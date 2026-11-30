@@ -2203,6 +2203,10 @@
         {
           "period": "2026-09",
           "value": 7686593
+        },
+        {
+          "period": "2026-10",
+          "value": 7610059
         }
       ]
     },
@@ -4056,6 +4060,10 @@
         {
           "period": "2026-09",
           "value": 7.20201
+        },
+        {
+          "period": "2026-10",
+          "value": 7.07562
         }
       ]
     },
@@ -5909,6 +5917,10 @@
         {
           "period": "2026-09",
           "value": 7.2405
+        },
+        {
+          "period": "2026-10",
+          "value": 7.11456
         }
       ]
     },
@@ -7810,6 +7822,10 @@
         {
           "period": "2026-09",
           "value": 941566
+        },
+        {
+          "period": "2026-10",
+          "value": 1139826
         }
       ]
     },
@@ -8973,13 +8989,6 @@
   ],
   "weeklyBills": [
     {
-      "week": "2026-08-10 ~ 2026-08-14",
-      "primaryIssue": 589092,
-      "primaryRedeem": 514364,
-      "secondaryOutright": 1002342,
-      "secondaryRepo": 904460
-    },
-    {
       "week": "2026-08-17 ~ 2026-08-21",
       "primaryIssue": 521164,
       "primaryRedeem": 532725,
@@ -9076,6 +9085,13 @@
       "primaryRedeem": 657993,
       "secondaryOutright": 1066824,
       "secondaryRepo": 1141428
+    },
+    {
+      "week": "2026-11-23 ~ 2026-11-27",
+      "primaryIssue": 530328,
+      "primaryRedeem": 593414,
+      "secondaryOutright": 863378,
+      "secondaryRepo": 1215906
     }
   ],
   "ncdAuctions": [
@@ -9087,12 +9103,12 @@
       "awardRate": 1.577
     }
   ],
-  "updatedAt": "2026-11-27T13:32:25.844Z",
+  "updatedAt": "2026-11-30T14:57:58.471Z",
   "sources": [
     {
       "label": "央行 OpenData 貨幣總計數與準備貨幣",
       "url": "https://data.gov.tw/dataset/6024",
-      "asOf": "2026-09"
+      "asOf": "2026-10"
     },
     {
       "label": "央行 OpenData 金融機構存款準備金",
@@ -9107,7 +9123,7 @@
     {
       "label": "集保票券保管結算交割週統計",
       "url": "https://www.tdcc.com.tw/portal/zh/tcWeb/tc_05sat_main02_3",
-      "asOf": "2026-11-16 ~ 2026-11-20"
+      "asOf": "2026-11-23 ~ 2026-11-27"
     },
     {
       "label": "央行 364 天期定期存單開標結果",
