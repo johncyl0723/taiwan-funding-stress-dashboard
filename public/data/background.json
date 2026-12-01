@@ -8983,6 +8983,10 @@
         {
           "period": "2026-10",
           "value": 3.32
+        },
+        {
+          "period": "2026-11",
+          "value": 3.32
         }
       ]
     }
@@ -9103,7 +9107,7 @@
       "awardRate": 1.577
     }
   ],
-  "updatedAt": "2026-11-30T14:57:58.471Z",
+  "updatedAt": "2026-12-01T22:18:42.015Z",
   "sources": [
     {
       "label": "央行 OpenData 貨幣總計數與準備貨幣",
@@ -9118,7 +9122,7 @@
     {
       "label": "央行 OpenData 五大銀行存放款利率",
       "url": "https://data.gov.tw/dataset/10359",
-      "asOf": "2026-10"
+      "asOf": "2026-11"
     },
     {
       "label": "集保票券保管結算交割週統計",
