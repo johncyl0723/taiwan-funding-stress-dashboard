@@ -9105,9 +9105,16 @@
       "bidAmount": 2731.7,
       "bidToCover": 2.48,
       "awardRate": 1.577
+    },
+    {
+      "date": "2026-12-01",
+      "issueAmount": 1100,
+      "bidAmount": 2699.25,
+      "bidToCover": 2.45,
+      "awardRate": 1.551
     }
   ],
-  "updatedAt": "2026-12-03T03:29:53.321Z",
+  "updatedAt": "2026-12-04T05:00:58.241Z",
   "sources": [
     {
       "label": "央行 OpenData 貨幣總計數與準備貨幣",
@@ -9132,7 +9139,7 @@
     {
       "label": "央行 364 天期定期存單開標結果",
       "url": "https://www.cbc.gov.tw/tw/lp-1163-1.html",
-      "asOf": "2026-11-01"
+      "asOf": "2026-12-01"
     }
   ]
 }
