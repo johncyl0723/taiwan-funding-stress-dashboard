@@ -8993,13 +8993,6 @@
   ],
   "weeklyBills": [
     {
-      "week": "2026-08-17 ~ 2026-08-21",
-      "primaryIssue": 521164,
-      "primaryRedeem": 532725,
-      "secondaryOutright": 905086,
-      "secondaryRepo": 928612
-    },
-    {
       "week": "2026-08-24 ~ 2026-08-28",
       "primaryIssue": 612736,
       "primaryRedeem": 617279,
@@ -9096,6 +9089,13 @@
       "primaryRedeem": 593414,
       "secondaryOutright": 863378,
       "secondaryRepo": 1215906
+    },
+    {
+      "week": "2026-11-30 ~ 2026-12-04",
+      "primaryIssue": 496343,
+      "primaryRedeem": 481944,
+      "secondaryOutright": 945744,
+      "secondaryRepo": 1234510
     }
   ],
   "ncdAuctions": [
@@ -9114,7 +9114,7 @@
       "awardRate": 1.551
     }
   ],
-  "updatedAt": "2026-12-04T05:00:58.241Z",
+  "updatedAt": "2026-12-07T14:46:58.464Z",
   "sources": [
     {
       "label": "央行 OpenData 貨幣總計數與準備貨幣",
@@ -9134,7 +9134,7 @@
     {
       "label": "集保票券保管結算交割週統計",
       "url": "https://www.tdcc.com.tw/portal/zh/tcWeb/tc_05sat_main02_3",
-      "asOf": "2026-11-23 ~ 2026-11-27"
+      "asOf": "2026-11-30 ~ 2026-12-04"
     },
     {
       "label": "央行 364 天期定期存單開標結果",
