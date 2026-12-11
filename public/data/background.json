@@ -9100,13 +9100,6 @@
   ],
   "ncdAuctions": [
     {
-      "date": "2026-11-01",
-      "issueAmount": 1100,
-      "bidAmount": 2731.7,
-      "bidToCover": 2.48,
-      "awardRate": 1.577
-    },
-    {
       "date": "2026-12-01",
       "issueAmount": 1100,
       "bidAmount": 2699.25,
@@ -9114,7 +9107,7 @@
       "awardRate": 1.551
     }
   ],
-  "updatedAt": "2026-12-10T19:18:39.345Z",
+  "updatedAt": "2026-12-11T20:32:47.678Z",
   "sources": [
     {
       "label": "央行 OpenData 貨幣總計數與準備貨幣",
