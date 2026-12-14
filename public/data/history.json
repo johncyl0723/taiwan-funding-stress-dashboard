@@ -14090,5 +14090,68 @@
     "compositeZ": -0.299,
     "compositeZ5d": -0.112,
     "guardApplied": null
+  },
+  {
+    "date": "2026-12-14",
+    "status": "normal",
+    "eventFlags": [
+      "理監事會前後"
+    ],
+    "tfssBp": 41.72,
+    "tfssChange5dBp": -0.01,
+    "taibir90Primary": 2.101,
+    "taibir90Secondary": 1.8957,
+    "primarySecondaryBp": 20.53,
+    "taibirSlopeBp": 34.1,
+    "taibor3m": 1.68378,
+    "taiborSlopeBp": 29.97,
+    "overnightRate": 0.812,
+    "corridorPosition": -0.0111,
+    "ncdNetIssuance": 35200,
+    "ncdNetIssuance5d": 26450,
+    "ncdOutstanding": 5768050,
+    "repoOperation": false,
+    "foreignNet": 24907,
+    "foreignNet5d": -94256,
+    "usdTwd": 33.04,
+    "usdTwdVol20": 3.54,
+    "sofr90": 3.93032,
+    "fxNominalSpreadBp": 224.65,
+    "stats": {
+      "percentile60": 82.5,
+      "percentile120": 88.75,
+      "zScore60": 0.7423436394153661,
+      "zScore120": 1.0487697298446994,
+      "sample60": 60,
+      "sample120": 120,
+      "provisional": false
+    },
+    "compositeInputs": {
+      "tfss": 1.0487697298446994,
+      "primarySecondary": -2.1627133928502777,
+      "taiborSlope": 0.46100502113508846,
+      "corridor": -0.9831152841914469,
+      "ncdNetIssuance": 0.4469161024636412
+    },
+    "compositeDispersion": {
+      "tfss": 0.4179500235939965,
+      "primarySecondary": 1.2319786225372942,
+      "taiborSlope": 0.05983304317478395,
+      "corridor": 0.005199458037996742,
+      "ncdNetIssuance": 189815.8430388134
+    },
+    "excludedInputs": [
+      {
+        "key": "taiborSlope",
+        "reason": "TAIBOR 斜率：120 日標準差 0.06 低於材料性門檻 0.25，變動幅度不具經濟意義"
+      },
+      {
+        "key": "corridor",
+        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+      }
+    ],
+    "compositeZ": -0.222,
+    "compositeZ5d": -0.156,
+    "guardApplied": null
   }
 ]
