@@ -766,6 +766,10 @@
         {
           "period": "2026-10",
           "value": 714
+        },
+        {
+          "period": "2026-11",
+          "value": 633
         }
       ]
     },
@@ -9107,7 +9111,7 @@
       "awardRate": 1.551
     }
   ],
-  "updatedAt": "2026-12-16T15:08:10.989Z",
+  "updatedAt": "2026-12-17T10:49:08.017Z",
   "sources": [
     {
       "label": "央行 OpenData 貨幣總計數與準備貨幣",
@@ -9117,7 +9121,7 @@
     {
       "label": "央行 OpenData 金融機構存款準備金",
       "url": "https://data.gov.tw/dataset/16900",
-      "asOf": "2026-10"
+      "asOf": "2026-11"
     },
     {
       "label": "央行 OpenData 五大銀行存放款利率",

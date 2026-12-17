@@ -4128,7 +4128,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.821,
-    "corridorPosition": -0.0034,
+    "corridorPosition": -0.0031,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4152,14 +4152,14 @@
       "tfss": 2.3634868515641894,
       "primarySecondary": -3.7155144246914875,
       "taiborSlope": 1,
-      "corridor": -0.3899038828801311,
+      "corridor": -0.30307650810425163,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.2988732424112686,
       "primarySecondary": 0.5910810621999695,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.003388149463453997,
+      "corridor": 0.0033863257693356207,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4195,7 +4195,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.822,
-    "corridorPosition": -0.0026,
+    "corridorPosition": -0.0023,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4219,14 +4219,14 @@
       "tfss": 2.2134828714496066,
       "primarySecondary": -3.2400813072067054,
       "taiborSlope": 1,
-      "corridor": -0.15242420456390698,
+      "corridor": -0.06625105956298509,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.3124788881757541,
       "primarySecondary": 0.6636921925025854,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.0033594990177727643,
+      "corridor": 0.0033571356378383397,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4262,7 +4262,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4286,14 +4286,14 @@
       "tfss": 2.088836223653611,
       "primarySecondary": -2.910213698096085,
       "taiborSlope": 1,
-      "corridor": 1.1060791045557927,
+      "corridor": 1.0465722872998382,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.3243677090313152,
       "primarySecondary": 0.7238405253961314,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.003366602622020233,
+      "corridor": 0.0033604455184038174,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4329,7 +4329,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4353,14 +4353,14 @@
       "tfss": 1.9831235730185788,
       "primarySecondary": -2.6641508433260985,
       "taiborSlope": 1,
-      "corridor": 0.3306870544051861,
+      "corridor": 0.35871690471151624,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.33482532759634515,
       "primarySecondary": 0.7748810489358995,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.0033415278441654996,
+      "corridor": 0.003335963961968947,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4396,7 +4396,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.823,
-    "corridorPosition": -0.0017,
+    "corridorPosition": -0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4420,14 +4420,14 @@
       "tfss": 1.891990683900859,
       "primarySecondary": -2.471521223506916,
       "taiborSlope": 1,
-      "corridor": 0.09051817874956548,
+      "corridor": 0.14763029209477901,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.34407166890202184,
       "primarySecondary": 0.8188971024718276,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.0033142513928611345,
+      "corridor": 0.0033091080646938014,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4463,7 +4463,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4487,14 +4487,14 @@
       "tfss": 1.8123674801795582,
       "primarySecondary": -2.3154206884191413,
       "taiborSlope": 1,
-      "corridor": 1.0963861333373133,
+      "corridor": 1.0364346544112648,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.3522803986740401,
       "primarySecondary": 0.857295613677551,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.0033202924316128534,
+      "corridor": 0.003311601025600389,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4530,7 +4530,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4554,14 +4554,14 @@
       "tfss": 1.9200958513346817,
       "primarySecondary": -2.185594430380755,
       "taiborSlope": 1,
-      "corridor": 1.0774196418128252,
+      "corridor": 1.0195210218538044,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.3620102294057103,
       "primarySecondary": 0.8910835161087138,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.0033251107957451365,
+      "corridor": 0.0033131026289540686,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4597,7 +4597,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4621,14 +4621,14 @@
       "tfss": 1.8404445614071898,
       "primarySecondary": -2.0754126335505156,
       "taiborSlope": 1,
-      "corridor": 0.8257573480748823,
+      "corridor": 0.7978380396708018,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.37068338624695063,
       "primarySecondary": 0.9210127425173259,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.0033170307311048163,
+      "corridor": 0.003303850366783241,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4664,7 +4664,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4688,14 +4688,14 @@
       "tfss": 1.7699486262678616,
       "primarySecondary": -1.9803735709392076,
       "taiborSlope": 1,
-      "corridor": 1.0495473390675607,
+      "corridor": 0.9941486949409731,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.37843933540068514,
       "primarySecondary": 0.9476632592290162,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.003320112637998005,
+      "corridor": 0.003303947791039857,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4731,7 +4731,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4755,14 +4755,14 @@
       "tfss": 1.7069786309433095,
       "primarySecondary": -1.897298892400372,
       "taiborSlope": 1,
-      "corridor": 1.0329812423886195,
+      "corridor": 0.9792835160511127,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.38539272310256195,
       "primarySecondary": 0.9714938922366213,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.0033222463690459666,
+      "corridor": 0.003303280849546788,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4822,14 +4822,14 @@
       "tfss": 1.6502842391608146,
       "primarySecondary": -1.8238720801367394,
       "taiborSlope": 1,
-      "corridor": 0.516328529257835,
+      "corridor": 0.5201858163702894,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.39163907291650923,
       "primarySecondary": 0.9928751104335507,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.003304040068647524,
+      "corridor": 0.0032852783949497266,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4865,7 +4865,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4889,14 +4889,14 @@
       "tfss": 1.5988878543971863,
       "primarySecondary": -1.7583595321951946,
       "taiborSlope": 1,
-      "corridor": 1.0153395601090152,
+      "corridor": 0.9628284387725107,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.39725888970027795,
       "primarySecondary": 1.0121110841262317,
       "taiborSlope": 3.197442310920451e-14,
-      "corridor": 0.003305182310222269,
+      "corridor": 0.00328382978582687,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4932,7 +4932,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -4956,14 +4956,14 @@
       "tfss": 1.5520126054583745,
       "primarySecondary": -1.6994345883904096,
       "taiborSlope": 1,
-      "corridor": 0.7643663514084756,
+      "corridor": 0.7411981858967518,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.40232068828886064,
       "primarySecondary": 1.0294550536838891,
       "taiborSlope": 2.842170943040401e-14,
-      "corridor": 0.0032953315842184205,
+      "corridor": 0.00327319602595424,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -4999,7 +4999,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.823,
-    "corridorPosition": -0.0017,
+    "corridorPosition": -0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5023,14 +5023,14 @@
       "tfss": 1.5090322870261312,
       "primarySecondary": -1.6460624135735356,
       "taiborSlope": 1,
-      "corridor": -0.024451947750806922,
+      "corridor": 0.038244507178938195,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.4068832756454851,
       "primarySecondary": 1.0451203545791052,
       "taiborSlope": 2.842170943040401e-14,
-      "corridor": 0.003271723006088907,
+      "corridor": 0.0032497663966280822,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5040,7 +5040,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -5066,7 +5066,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5090,14 +5090,14 @@
       "tfss": 1.4694357593997218,
       "primarySecondary": -1.5974223333495834,
       "taiborSlope": 1,
-      "corridor": 1.000356237025808,
+      "corridor": 0.9484400804406399,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.4109975018412551,
       "primarySecondary": 1.0592885251533848,
       "taiborSlope": 2.4868995751603507e-14,
-      "corridor": 0.003272073802779993,
+      "corridor": 0.003247734626218837,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5107,7 +5107,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -5133,7 +5133,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5157,14 +5157,14 @@
       "tfss": 1.882986074723834,
       "primarySecondary": -1.7278632077578828,
       "taiborSlope": 1,
-      "corridor": 0.986552743892319,
+      "corridor": 0.9360017986773387,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.42006032469012355,
       "primarySecondary": 1.077407571888437,
       "taiborSlope": 2.1316282072803006e-14,
-      "corridor": 0.003271774162872418,
+      "corridor": 0.0032451860715356344,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5174,7 +5174,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -5200,7 +5200,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5224,14 +5224,14 @@
       "tfss": 1.8175365836018078,
       "primarySecondary": -1.7604498907121806,
       "taiborSlope": 1,
-      "corridor": 0.734173484541391,
+      "corridor": 0.7128185199070227,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.42827897134819465,
       "primarySecondary": 1.0965811640882337,
       "taiborSlope": 1.7763568394002505e-14,
-      "corridor": 0.0032615186987323143,
+      "corridor": 0.003234314748662132,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5241,7 +5241,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -5267,7 +5267,7 @@
     "taibor3m": 1.678,
     "taiborSlopeBp": 29.8,
     "overnightRate": 0.828,
-    "corridorPosition": 0.0026,
+    "corridorPosition": 0.0023,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5291,14 +5291,14 @@
       "tfss": 1.7584693669108278,
       "primarySecondary": -1.7058283340578624,
       "taiborSlope": 1,
-      "corridor": 1.2338221291016824,
+      "corridor": 1.1578381542021858,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.4357482788262049,
       "primarySecondary": 1.1140115696633268,
       "taiborSlope": 1.4210854715202004e-14,
-      "corridor": 0.0032737208175460685,
+      "corridor": 0.0032422960328516762,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5308,7 +5308,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -5334,7 +5334,7 @@
     "taibor3m": 1.67822,
     "taiborSlopeBp": 29.81,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5358,14 +5358,14 @@
       "tfss": 1.6622585363020494,
       "primarySecondary": -1.6559946304242434,
       "taiborSlope": 8.60232526705733,
-      "corridor": 0.9467058057173291,
+      "corridor": 0.9000379302744316,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.44203065571486777,
       "primarySecondary": 1.1298810326441422,
       "taiborSlope": 0.001146976702272122,
-      "corridor": 0.0032716957207064466,
+      "corridor": 0.00323838203771918,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5375,7 +5375,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -5401,7 +5401,7 @@
     "taibor3m": 1.67822,
     "taiborSlopeBp": 29.81,
     "overnightRate": 0.828,
-    "corridorPosition": 0.0026,
+    "corridorPosition": 0.0023,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5425,14 +5425,14 @@
       "tfss": 4.995418000333686,
       "primarySecondary": -0.43945082363455107,
       "taiborSlope": 6.082762530307681,
-      "corridor": 1.2019806571244276,
+      "corridor": 1.1297655444234067,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.558875790100386,
       "primarySecondary": 1.1229580693543308,
       "taiborSlope": 0.0016007269816571078,
-      "corridor": 0.00328186382927534,
+      "corridor": 0.0032447347078150652,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5442,7 +5442,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -5466,7 +5466,7 @@
     "taibor3m": 1.67822,
     "taiborSlopeBp": 29.81,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5490,14 +5490,14 @@
       "tfss": 4.232120401593137,
       "primarySecondary": -0.4355317863141369,
       "taiborSlope": 4.966554808592578,
-      "corridor": 0.13461461157090554,
+      "corridor": 0.17320139007973068,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.6498277441955745,
       "primarySecondary": 1.1161513769156435,
       "taiborSlope": 0.0019350213539932957,
-      "corridor": 0.003260872158219066,
+      "corridor": 0.003224232543309778,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5507,7 +5507,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -5531,7 +5531,7 @@
     "taibor3m": 1.67822,
     "taiborSlopeBp": 29.81,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5555,14 +5555,14 @@
       "tfss": 3.7374158708275087,
       "primarySecondary": -0.4317157632876708,
       "taiborSlope": 4.30116263352916,
-      "corridor": 0.13373338008923155,
+      "corridor": 0.17205446041481245,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.7250212382046137,
       "primarySecondary": 1.10945818746052,
       "taiborSlope": 0.0022057244274463887,
-      "corridor": 0.003240278029645249,
+      "corridor": 0.003204113685590862,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5596,7 +5596,7 @@
     "taibor3m": 1.67833,
     "taiborSlopeBp": 29.81,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5620,14 +5620,14 @@
       "tfss": 3.3731343936373857,
       "primarySecondary": -0.427998319233242,
       "taiborSlope": 3.8470768123416934,
-      "corridor": -2.382020262067277,
+      "corridor": -2.1502314511798124,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.7887559165040896,
       "primarySecondary": 1.1028757924864396,
       "taiborSlope": 0.0024348587419832303,
-      "corridor": 0.003343614279381964,
+      "corridor": 0.0032825433021307924,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5661,7 +5661,7 @@
     "taibor3m": 1.67856,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5685,14 +5685,14 @@
       "tfss": 3.0758253535427817,
       "primarySecondary": -0.42437528165608296,
       "taiborSlope": 7.139306476806514,
-      "corridor": 0.9267816862273501,
+      "corridor": 0.8861310737460284,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.8430257579525249,
       "primarySecondary": 1.0964015445715012,
       "taiborSlope": 0.004062019202317489,
-      "corridor": 0.003340862304480686,
+      "corridor": 0.003278296051304702,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5726,7 +5726,7 @@
     "taibor3m": 1.67867,
     "taiborSlopeBp": 29.85,
     "overnightRate": 0.828,
-    "corridorPosition": 0.0026,
+    "corridorPosition": 0.0023,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5750,14 +5750,14 @@
       "tfss": 3.483546832664645,
       "primarySecondary": 0.18534964561306205,
       "taiborSlope": 7.168866168405647,
-      "corridor": 1.1784040572611987,
+      "corridor": 1.1144103041195932,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.9206659914884207,
       "primarySecondary": 1.0889202687598059,
       "taiborSlope": 0.006750727463946607,
-      "corridor": 0.0033493720222078824,
+      "corridor": 0.0032835834752534426,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5791,7 +5791,7 @@
     "taibor3m": 1.67867,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5815,14 +5815,14 @@
       "tfss": 3.2000902312263153,
       "primarySecondary": 0.07462212235712087,
       "taiborSlope": 3.7914377220282436,
-      "corridor": 0.6649210300711753,
+      "corridor": 0.6518537879789108,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 0.9882967855181117,
       "primarySecondary": 1.0813742881538497,
       "taiborSlope": 0.007397927262489018,
-      "corridor": 0.0033380087179440973,
+      "corridor": 0.0032720939397797885,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5856,7 +5856,7 @@
     "taibor3m": 1.67867,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5880,14 +5880,14 @@
       "tfss": 3.0255346756837564,
       "primarySecondary": 0.06492341446247678,
       "taiborSlope": 3.4792618696947537,
-      "corridor": 0.894719476580265,
+      "corridor": 0.8566929557306033,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.0505558492621134,
       "primarySecondary": 1.0739735113219526,
       "taiborSlope": 0.007964575364355492,
-      "corridor": 0.0033341540093911964,
+      "corridor": 0.0032669758307234224,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5921,7 +5921,7 @@
     "taibor3m": 1.67878,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -5945,14 +5945,14 @@
       "tfss": 3.3401921315654626,
       "primarySecondary": -0.45277263886492697,
       "taiborSlope": 4.181518536290215,
-      "corridor": 0.6492147069055524,
+      "corridor": 0.6370290730440429,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.1336538356094266,
       "primarySecondary": 1.0681931882216051,
       "taiborSlope": 0.008911094005332663,
-      "corridor": 0.0033226956108631084,
+      "corridor": 0.0032554393693522135,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -5988,7 +5988,7 @@
     "taibor3m": 1.679,
     "taiborSlopeBp": 29.86,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6012,14 +6012,14 @@
       "tfss": 3.54246500846631,
       "primarySecondary": 0.10818635968842943,
       "taiborSlope": 5.2406589445274445,
-      "corridor": 0.6437903274090859,
+      "corridor": 0.6317644709085926,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.2357120412494527,
       "primarySecondary": 1.061131923937829,
       "taiborSlope": 0.010797923675843188,
-      "corridor": 0.0033112717217445224,
+      "corridor": 0.0032439490650027453,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6029,7 +6029,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6055,7 +6055,7 @@
     "taibor3m": 1.679,
     "taiborSlopeBp": 29.86,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6079,14 +6079,14 @@
       "tfss": 3.547614489516719,
       "primarySecondary": -0.05167563252671779,
       "taiborSlope": 4.535919584163764,
-      "corridor": 0.6384996815258676,
+      "corridor": 0.6266282726956001,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.345641078978679,
       "primarySecondary": 1.0541464428587175,
       "taiborSlope": 0.012330516782842242,
-      "corridor": 0.0032998869148232893,
+      "corridor": 0.0032325087832939404,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6096,7 +6096,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6122,7 +6122,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.86,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6146,14 +6146,14 @@
       "tfss": 3.261678885955138,
       "primarySecondary": -0.5216300372988063,
       "taiborSlope": 4.055643474544429,
-      "corridor": 0.871974390461994,
+      "corridor": 0.8349140344600602,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.4415729494999452,
       "primarySecondary": 1.0491587679779595,
       "taiborSlope": 0.013632203291257578,
-      "corridor": 0.0032954674470064647,
+      "corridor": 0.0032269823746651897,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6163,7 +6163,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6189,7 +6189,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6213,14 +6213,14 @@
       "tfss": 3.0400116325805024,
       "primarySecondary": -0.5173738417382143,
       "taiborSlope": 2.481056173515947,
-      "corridor": 0.8632843729031464,
+      "corridor": 0.8268880636629756,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.5268581925545477,
       "primarySecondary": 1.0442283058635213,
       "taiborSlope": 0.014061093823174699,
-      "corridor": 0.003290814915779576,
+      "corridor": 0.0032212780431693515,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6230,7 +6230,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6256,7 +6256,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6280,14 +6280,14 @@
       "tfss": 2.8581543974114836,
       "primarySecondary": -0.673884578907342,
       "taiborSlope": 2.385946309585209,
-      "corridor": 0.6153612173221633,
+      "corridor": 0.6048872688448866,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.603451302895192,
       "primarySecondary": 1.0406319490525353,
       "taiborSlope": 0.014457316949632726,
-      "corridor": 0.003279338169654924,
+      "corridor": 0.003209809717793466,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6297,7 +6297,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6347,14 +6347,14 @@
       "tfss": 2.7054602602281523,
       "primarySecondary": -0.8848753177093377,
       "taiborSlope": 2.3009976513602077,
-      "corridor": 0.3387976441954844,
+      "corridor": 0.3534216852204907,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.6727745243681227,
       "primarySecondary": 1.0392707103421124,
       "taiborSlope": 0.014824487583007858,
-      "corridor": 0.0032631736805042756,
+      "corridor": 0.0031941698432698174,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6364,7 +6364,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6390,7 +6390,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.823,
-    "corridorPosition": -0.0017,
+    "corridorPosition": -0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6414,14 +6414,14 @@
       "tfss": 2.9178852942852216,
       "primarySecondary": -0.3150100606020411,
       "taiborSlope": 2.2245208746867933,
-      "corridor": -0.18113086823851934,
+      "corridor": -0.11553519512740544,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.7586302969248548,
       "primarySecondary": 1.0334766925645074,
       "taiborSlope": 0.015165631449073031,
-      "corridor": 0.0032457862849633325,
+      "corridor": 0.0031768065707443007,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6457,7 +6457,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.821,
-    "corridorPosition": -0.0034,
+    "corridorPosition": -0.0031,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6481,14 +6481,14 @@
       "tfss": 2.7602773062604555,
       "primarySecondary": -0.3128941101640605,
       "taiborSlope": 2.1551953931131136,
-      "corridor": -0.6991600429308698,
+      "corridor": -0.6145321567251306,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.8363743481598238,
       "primarySecondary": 1.0277769871891456,
       "taiborSlope": 0.015483313171523525,
-      "corridor": 0.0032368032200098557,
+      "corridor": 0.0031660705670497544,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6524,7 +6524,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.819,
-    "corridorPosition": -0.0051,
+    "corridorPosition": -0.0046,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6548,14 +6548,14 @@
       "tfss": 2.7809962745659975,
       "primarySecondary": -0.15624508308866975,
       "taiborSlope": 2.0919719363479277,
-      "corridor": -1.2080715610805066,
+      "corridor": -1.075611036448651,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.9179656839055486,
       "primarySecondary": 1.0217188986757377,
       "taiborSlope": 0.0157797301744892,
-      "corridor": 0.0032451969186497722,
+      "corridor": 0.00316899142443892,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6591,7 +6591,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.821,
-    "corridorPosition": -0.0034,
+    "corridorPosition": -0.0031,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6615,14 +6615,14 @@
       "tfss": 2.6452969373425708,
       "primarySecondary": -0.15528970436560766,
       "taiborSlope": 2.034004846751077,
-      "corridor": -0.6788827974115625,
+      "corridor": -0.5979096470727282,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 1.9923499205165525,
       "primarySecondary": 1.0157666014142972,
       "taiborSlope": 0.01605678301123777,
-      "corridor": 0.0032359171848429006,
+      "corridor": 0.0031581659228701775,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6658,7 +6658,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.819,
-    "corridorPosition": -0.0051,
+    "corridorPosition": -0.0046,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6682,14 +6682,14 @@
       "tfss": 2.527701772421589,
       "primarySecondary": -0.15435163933868704,
       "taiborSlope": 1.9806039420743486,
-      "corridor": -1.188841786117361,
+      "corridor": -1.0608001111821082,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.0605092728905197,
       "primarySecondary": 1.0099170543898166,
       "taiborSlope": 0.016316129028724362,
-      "corridor": 0.0032433159052028568,
+      "corridor": 0.0031604743849539614,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6725,7 +6725,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.822,
-    "corridorPosition": -0.0026,
+    "corridorPosition": -0.0023,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6749,14 +6749,14 @@
       "tfss": 2.4245129789407596,
       "primarySecondary": -0.15343037130627535,
       "taiborSlope": 1.9311995946770109,
-      "corridor": -0.4154648490792011,
+      "corridor": -0.3311307655497435,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.123226702594695,
       "primarySecondary": 1.0041673374712663,
       "taiborSlope": 0.016559223994666618,
-      "corridor": 0.0032293145127444945,
+      "corridor": 0.003145786423491306,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6766,7 +6766,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6792,7 +6792,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6816,14 +6816,14 @@
       "tfss": 2.3330105149766878,
       "primarySecondary": -0.15252540490046923,
       "taiborSlope": 1.8853169422794371,
-      "corridor": 0.11038220179922048,
+      "corridor": 0.14492871550375372,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.1811392006118044,
       "primarySecondary": 0.9985146453083353,
       "taiborSlope": 0.01678735486130672,
-      "corridor": 0.003212829328253512,
+      "corridor": 0.0031298714395280236,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6833,7 +6833,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6859,7 +6859,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.823,
-    "corridorPosition": -0.0017,
+    "corridorPosition": -0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6883,14 +6883,14 @@
       "tfss": 2.526970225573096,
       "primarySecondary": 0.5147314146856584,
       "taiborSlope": 1.842556536123331,
-      "corridor": -0.13789693496716676,
+      "corridor": -0.07831749093282517,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.252967510486067,
       "primarySecondary": 0.9943402854686039,
       "taiborSlope": 0.01700166589088776,
-      "corridor": 0.003196708662419287,
+      "corridor": 0.003113960216493493,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6900,7 +6900,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6926,7 +6926,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.818,
-    "corridorPosition": -0.006,
+    "corridorPosition": -0.0054,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -6950,14 +6950,14 @@
       "tfss": 2.4271694762158598,
       "primarySecondary": 0.511071345054539,
       "taiborSlope": 1.8025796098013764,
-      "corridor": -1.459399473409525,
+      "corridor": -1.312318885610283,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.3192502782798905,
       "primarySecondary": 0.9902089417209413,
       "taiborSlope": 0.01720317973280162,
-      "corridor": 0.003215657795165176,
+      "corridor": 0.003125780057727807,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -6967,7 +6967,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -6993,7 +6993,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.818,
-    "corridorPosition": -0.006,
+    "corridorPosition": -0.0054,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7017,14 +7017,14 @@
       "tfss": 2.338330195537071,
       "primarySecondary": 0.507488257587391,
       "taiborSlope": 1.7650967190368676,
-      "corridor": -1.4368632667739505,
+      "corridor": -1.2946403687386248,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.380616166737791,
       "primarySecondary": 0.986120244089162,
       "taiborSlope": 0.017392814608337148,
-      "corridor": 0.0032334322321644505,
+      "corridor": 0.0031367784429251607,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7034,7 +7034,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7060,7 +7060,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7084,14 +7084,14 @@
       "tfss": 2.10456885594388,
       "primarySecondary": 0.9337853721357666,
       "taiborSlope": 1.729858877140431,
-      "corridor": 0.13969762456935333,
+      "corridor": 0.1709545885347616,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.427998540156292,
       "primarySecondary": 0.9854724733104921,
       "taiborSlope": 0.017571398456616653,
-      "corridor": 0.003217699312216239,
+      "corridor": 0.0031216674024992313,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7101,7 +7101,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7127,7 +7127,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.84,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7151,14 +7151,14 @@
       "tfss": 2.0444642976053573,
       "primarySecondary": 0.9243266365110061,
       "taiborSlope": 1.696650563042676,
-      "corridor": 0.1389978491672842,
+      "corridor": 0.17009014603393682,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.4722113426030696,
       "primarySecondary": 0.9847356500945352,
       "taiborSlope": 0.017739680681035794,
-      "corridor": 0.0032021937165373766,
+      "corridor": 0.003106772407871212,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7168,7 +7168,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7218,14 +7218,14 @@
       "tfss": 1.9892316820829166,
       "primarySecondary": 0.9151496334849709,
       "taiborSlope": 1.6652841516780004,
-      "corridor": 0.4176535158361297,
+      "corridor": 0.42513419857230145,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.5135332626336155,
       "primarySecondary": 0.9839157167095974,
       "taiborSlope": 0.017898341981261372,
-      "corridor": 0.003189339451111183,
+      "corridor": 0.0030943969810012717,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7235,7 +7235,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7285,14 +7285,14 @@
       "tfss": 1.9382465032596983,
       "primarySecondary": 0.9062406492687805,
       "taiborSlope": 1.6355954369482906,
-      "corridor": 0.4152925863448093,
+      "corridor": 0.4227181907205158,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.552208143968736,
       "primarySecondary": 0.983018213262222,
       "taiborSlope": 0.018048002643181033,
-      "corridor": 0.0031766297126610368,
+      "corridor": 0.0030821588566223553,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7302,7 +7302,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7328,7 +7328,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7352,14 +7352,14 @@
       "tfss": 1.890990871998994,
       "primarySecondary": 0.8975868867957,
       "taiborSlope": 1.0704095322614313,
-      "corridor": 0.6936667725248832,
+      "corridor": 0.6775196321264431,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.5884508035361367,
       "primarySecondary": 0.9820483088353787,
       "taiborSlope": 0.01806162291219167,
-      "corridor": 0.0031688057222265024,
+      "corridor": 0.0030742388029701066,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7369,7 +7369,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7395,7 +7395,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7419,14 +7419,14 @@
       "tfss": 1.8470312001597797,
       "primarySecondary": 0.889176388408169,
       "taiborSlope": 1.0596369380999657,
-      "corridor": 0.9377032992588158,
+      "corridor": 0.8974760216456703,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.6224516400053344,
       "primarySecondary": 0.9810108298402667,
       "taiborSlope": 0.018073117978080328,
-      "corridor": 0.003167111945859774,
+      "corridor": 0.0030715068782898717,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7436,7 +7436,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7462,7 +7462,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7486,14 +7486,14 @@
       "tfss": 1.8060013402647384,
       "primarySecondary": 0.8809979663675668,
       "taiborSlope": 1.0491831776733442,
-      "corridor": 0.9294998884904315,
+      "corridor": 0.8899290870461183,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.6543803296884656,
       "primarySecondary": 0.9799102858677685,
       "taiborSlope": 0.01808260275282137,
-      "corridor": 0.0031652032573607374,
+      "corridor": 0.0030686053093956335,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7503,7 +7503,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7529,7 +7529,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7553,14 +7553,14 @@
       "tfss": 1.767589671529444,
       "primarySecondary": 0.8730411402681848,
       "taiborSlope": 1.0390328276543483,
-      "corridor": 0.9215080783827511,
+      "corridor": 0.8825693935716752,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.6843888237240536,
       "primarySecondary": 0.9787508932922439,
       "taiborSlope": 0.018090185214568066,
-      "corridor": 0.0031630919827966377,
+      "corridor": 0.0030655442793075197,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7570,7 +7570,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7596,7 +7596,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7620,14 +7620,14 @@
       "tfss": 1.5431059464536758,
       "primarySecondary": 0.43110030929218973,
       "taiborSlope": 1.02917148943167,
-      "corridor": 0.0990654543843644,
+      "corridor": 0.13167596995350936,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7038475497499004,
       "primarySecondary": 0.9747198300366243,
       "taiborSlope": 0.018095966903712842,
-      "corridor": 0.0031486920182523274,
+      "corridor": 0.003051694720966906,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7663,7 +7663,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7687,14 +7687,14 @@
       "tfss": 1.5174112002804556,
       "primarySecondary": 0.4285413600735852,
       "taiborSlope": 1.0195857032046671,
-      "corridor": 0.9170337696546941,
+      "corridor": 0.8781985750597473,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7221362273038436,
       "primarySecondary": 0.9707347732516849,
       "taiborSlope": 0.01810004337696228,
-      "corridor": 0.0031465084939467976,
+      "corridor": 0.0030485960730357396,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7704,7 +7704,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7730,7 +7730,7 @@
     "taibor3m": 1.67911,
     "taiborSlopeBp": 29.83,
     "overnightRate": 0.828,
-    "corridorPosition": 0.0026,
+    "corridorPosition": 0.0023,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7754,14 +7754,14 @@
       "tfss": 1.4929586938743948,
       "primarySecondary": 0.42602744514201385,
       "taiborSlope": 1.010262870722342,
-      "corridor": 1.1899009933999578,
+      "corridor": 1.1288686094248812,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7393276097169386,
       "primarySecondary": 0.9667949631308705,
       "taiborSlope": 0.018102504623576304,
-      "corridor": 0.003152658391041802,
+      "corridor": 0.0030525660091669433,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7771,7 +7771,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7797,7 +7797,7 @@
     "taibor3m": 1.67944,
     "taiborSlopeBp": 29.87,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7821,14 +7821,14 @@
       "tfss": 1.4344571384297955,
       "primarySecondary": 0.4235572588967019,
       "taiborSlope": 3.06669514019936,
-      "corridor": 0.6465413635814719,
+      "corridor": 0.6334782649450127,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7540650253367582,
       "primarySecondary": 0.9628996521444807,
       "taiborSlope": 0.01883716982024416,
-      "corridor": 0.003144478959588683,
+      "corridor": 0.0030444160996412925,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7838,7 +7838,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7864,7 +7864,7 @@
     "taibor3m": 1.67944,
     "taiborSlopeBp": 29.87,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7888,14 +7888,14 @@
       "tfss": 1.4134283085045618,
       "primarySecondary": 0.4211295481211071,
       "taiborSlope": 2.9334636628704613,
-      "corridor": 0.6424869394184439,
+      "corridor": 0.6295521673377301,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7679033921769967,
       "primarySecondary": 0.9590481051438539,
       "taiborSlope": 0.019518440910943697,
-      "corridor": 0.0031363193929071255,
+      "corridor": 0.003036292342320401,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7905,7 +7905,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7931,7 +7931,7 @@
     "taibor3m": 1.67944,
     "taiborSlopeBp": 29.87,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -7955,14 +7955,14 @@
       "tfss": 1.3932979998167678,
       "primarySecondary": 0.4187431093112226,
       "taiborSlope": 2.8162128356366583,
-      "corridor": 0.8904767629668814,
+      "corridor": 0.8535508979784975,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.780894959387702,
       "primarySecondary": 0.9552395994239836,
       "taiborSlope": 0.02015273321914158,
-      "corridor": 0.00313354709885536,
+      "corridor": 0.003032738290544546,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -7972,7 +7972,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -7998,7 +7998,7 @@
     "taibor3m": 1.67944,
     "taiborSlopeBp": 29.87,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8022,14 +8022,14 @@
       "tfss": 1.374003995793231,
       "primarySecondary": 0.4163967861685562,
       "taiborSlope": 2.7119838272801,
-      "corridor": 0.8835557542593916,
+      "corridor": 0.8471524964671915,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.793088155103034,
       "primarySecondary": 0.951473424749496,
       "taiborSlope": 0.020745282106508566,
-      "corridor": 0.003130630911730422,
+      "corridor": 0.0030290732391427466,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8039,7 +8039,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8065,7 +8065,7 @@
     "taibor3m": 1.67944,
     "taiborSlopeBp": 29.87,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8089,14 +8089,14 @@
       "tfss": 1.355489948802167,
       "primarySecondary": 0.4140894672459336,
       "taiborSlope": 2.6185320245893955,
-      "corridor": 0.624243058772706,
+      "corridor": 0.6123965380715813,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8045279401161505,
       "primarySecondary": 0.9477488833484412,
       "taiborSlope": 0.02130043151857523,
-      "corridor": 0.003122402249640691,
+      "corridor": 0.003020918449058507,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8106,7 +8106,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8132,7 +8132,7 @@
     "taibor3m": 1.67944,
     "taiborSlopeBp": 29.87,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8156,14 +8156,14 @@
       "tfss": 1.3377046870141274,
       "primarySecondary": 0.4118200837351988,
       "taiborSlope": 2.5341196383768425,
-      "corridor": 0.8737953777096946,
+      "corridor": 0.8379513962120755,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8152561211527467,
       "primarySecondary": 0.9440652898778239,
       "taiborSlope": 0.02182183684688431,
-      "corridor": 0.0031193127077247824,
+      "corridor": 0.003017126219532272,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8173,7 +8173,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8199,7 +8199,7 @@
     "taibor3m": 1.68011,
     "taiborSlopeBp": 29.93,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8223,14 +8223,14 @@
       "tfss": 1.2964441723109663,
       "primarySecondary": 0.4095876073868611,
       "taiborSlope": 4.731236850744258,
-      "corridor": 0.613717024315083,
+      "corridor": 0.6024329939558828,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8244635113998346,
       "primarySecondary": 0.9404219713644328,
       "taiborSlope": 0.02416324472961452,
-      "corridor": 0.0031110788168686324,
+      "corridor": 0.0030089850366653856,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8240,7 +8240,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8266,7 +8266,7 @@
     "taibor3m": 1.68078,
     "taiborSlopeBp": 29.93,
     "overnightRate": 0.823,
-    "corridorPosition": -0.0017,
+    "corridorPosition": -0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8290,14 +8290,14 @@
       "tfss": 1.2565273724406811,
       "primarySecondary": 0.40739104855248076,
       "taiborSlope": 4.322297308643903,
-      "corridor": -0.22102540377404423,
+      "corridor": -0.16124471213800098,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.832256119130084,
       "primarySecondary": 0.9368182671240844,
       "taiborSlope": 0.02622710481093237,
-      "corridor": 0.0030986209634073654,
+      "corridor": 0.002996645725023119,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8307,7 +8307,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8333,7 +8333,7 @@
     "taibor3m": 1.68089,
     "taiborSlopeBp": 29.95,
     "overnightRate": 0.815,
-    "corridorPosition": -0.0085,
+    "corridorPosition": -0.0077,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8357,14 +8357,14 @@
       "tfss": 1.2384812338242381,
       "primarySecondary": 0.4052294543412736,
       "taiborSlope": 4.592943805334,
-      "corridor": -2.349032329200873,
+      "corridor": -2.1762682924150836,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8394014850648417,
       "primarySecondary": 0.9332535286621371,
       "taiborSlope": 0.028794168969891277,
-      "corridor": 0.0031598117691828834,
+      "corridor": 0.0030453506229442067,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8374,7 +8374,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8400,7 +8400,7 @@
     "taibor3m": 1.681,
     "taiborSlopeBp": 29.96,
     "overnightRate": 0.828,
-    "corridorPosition": 0.0026,
+    "corridorPosition": 0.0023,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8424,14 +8424,14 @@
       "tfss": 1.2210241650009968,
       "primarySecondary": 0.40310190688322994,
       "taiborSlope": 4.471120503931235,
-      "corridor": 1.151775022613668,
+      "corridor": 1.0966346861454461,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.845934629763983,
       "primarySecondary": 0.9297271195577586,
       "taiborSlope": 0.031517080906849126,
-      "corridor": 0.0031183752001465266,
+      "corridor": 0.002999327586680426,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8441,7 +8441,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8467,7 +8467,7 @@
     "taibor3m": 1.68156,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8491,14 +8491,14 @@
       "tfss": 1.186967174227473,
       "primarySecondary": 0.4010075216914459,
       "taiborSlope": 4.355652127268181,
-      "corridor": 0.8701355806268497,
+      "corridor": 0.838319194679397,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8513545776167373,
       "primarySecondary": 0.9262384153342027,
       "taiborSlope": 0.03432321857479736,
-      "corridor": 0.002963139757456983,
+      "corridor": 0.002836031925654811,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8508,7 +8508,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8534,7 +8534,7 @@
     "taibor3m": 1.68189,
     "taiborSlopeBp": 29.99,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8558,14 +8558,14 @@
       "tfss": 1.164121391376634,
       "primarySecondary": 0.39894544611715066,
       "taiborSlope": 4.469453585191233,
-      "corridor": 0.8566823106637966,
+      "corridor": 0.825333796831795,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.856041290616821,
       "primarySecondary": 0.922786803317117,
       "taiborSlope": 0.03756984236798888,
-      "corridor": 0.0029347713094701076,
+      "corridor": 0.0028049257268835718,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8575,7 +8575,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8625,14 +8625,14 @@
       "tfss": 1.145326168450239,
       "primarySecondary": 0.3969148578911788,
       "taiborSlope": 4.517013529750264,
-      "corridor": 0.2667173542770919,
+      "corridor": 0.2795128060334058,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.860136757476493,
       "primarySecondary": 0.9193716824826278,
       "taiborSlope": 0.04121454705427283,
-      "corridor": 0.0029181953136979844,
+      "corridor": 0.002787588439055439,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8642,7 +8642,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8668,7 +8668,7 @@
     "taibor3m": 1.68211,
     "taiborSlopeBp": 30.01,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8692,14 +8692,14 @@
       "tfss": 1.1338869920735393,
       "primarySecondary": 0.39491496374633833,
       "taiborSlope": 4.144812550542775,
-      "corridor": 0.5624582394569715,
+      "corridor": 0.5537726111293833,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.863869477757894,
       "primarySecondary": 0.915992463296852,
       "taiborSlope": 0.04449336717109875,
-      "corridor": 0.0028950297446178734,
+      "corridor": 0.0027628668685503698,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8709,7 +8709,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8759,14 +8759,14 @@
       "tfss": 1.1227838617695092,
       "primarySecondary": 0.39294499811532585,
       "taiborSlope": 3.8470588776087644,
-      "corridor": 0.246740863127065,
+      "corridor": 0.259151908733361,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8672574076313975,
       "primarySecondary": 0.9126485675482106,
       "taiborSlope": 0.047482160392673216,
-      "corridor": 0.002894399645100096,
+      "corridor": 0.0027622151688253566,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8776,7 +8776,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8826,14 +8826,14 @@
       "tfss": 1.1120006400815947,
       "primarySecondary": 0.3910042218994117,
       "taiborSlope": 3.6015700207161334,
-      "corridor": 0.246740863127065,
+      "corridor": 0.259151908733361,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.870317477120062,
       "primarySecondary": 0.9093394281738406,
       "taiborSlope": 0.050232722292235805,
-      "corridor": 0.002894399645100096,
+      "corridor": 0.002762215168825356,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8843,7 +8843,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8869,7 +8869,7 @@
     "taibor3m": 1.68211,
     "taiborSlopeBp": 30.01,
     "overnightRate": 0.826,
-    "corridorPosition": 0.0009,
+    "corridorPosition": 0.0008,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8893,14 +8893,14 @@
       "tfss": 1.1015222540460157,
       "primarySecondary": 0.38909192130336745,
       "taiborSlope": 3.3944453648516495,
-      "corridor": 0.5518060014903199,
+      "corridor": 0.5429820638874074,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.873065660804781,
       "primarySecondary": 0.9060644890812304,
       "taiborSlope": 0.05278230974694286,
-      "corridor": 0.002898059575915507,
+      "corridor": 0.0027655916586188612,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8910,7 +8910,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -8936,7 +8936,7 @@
     "taibor3m": 1.68211,
     "taiborSlopeBp": 30.01,
     "overnightRate": 0.827,
-    "corridorPosition": 0.0017,
+    "corridorPosition": 0.0015,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -8960,14 +8960,14 @@
       "tfss": 1.0913346065798655,
       "primarySecondary": 0.3872074067324539,
       "taiborSlope": 3.2164708330610337,
-      "corridor": 0.8180828535984993,
+      "corridor": 0.7868230604183114,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8755170426958956,
       "primarySecondary": 0.9028232049660571,
       "taiborSlope": 0.055158798532560144,
-      "corridor": 0.002906184855900716,
+      "corridor": 0.002772753845708072,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -8977,7 +8977,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9027,14 +9027,14 @@
       "tfss": 1.0814244967211097,
       "primarySecondary": 0.3853500117476146,
       "taiborSlope": 3.0612642669547556,
-      "corridor": 0.22603568387973108,
+      "corridor": 0.2384536853005556,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.877685875838433,
       "primarySecondary": 0.8996150411271597,
       "taiborSlope": 0.057383698808014236,
-      "corridor": 0.0029014592832266707,
+      "corridor": 0.0027678330874530742,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9044,7 +9044,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9070,7 +9070,7 @@
     "taibor3m": 1.68289,
     "taiborSlopeBp": 30.03,
     "overnightRate": 0.815,
-    "corridorPosition": -0.0085,
+    "corridorPosition": -0.0077,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -9094,14 +9094,14 @@
       "tfss": 1.0361923653583747,
       "primarySecondary": 0.3920918756323827,
       "taiborSlope": 3.229867668881911,
-      "corridor": -2.7263393447527364,
+      "corridor": -2.5866785769521443,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.878326553746118,
       "primarySecondary": 0.8962610258116153,
       "taiborSlope": 0.05998697775350922,
-      "corridor": 0.0028799300724535334,
+      "corridor": 0.002727113731686956,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9111,7 +9111,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9137,7 +9137,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.819,
-    "corridorPosition": -0.0051,
+    "corridorPosition": -0.0046,
     "ncdNetIssuance": null,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": null,
@@ -9161,14 +9161,14 @@
       "tfss": 1.0156538394516188,
       "primarySecondary": 0.3989013056109916,
       "taiborSlope": 2.9259711586891255,
-      "corridor": -1.5457551241423388,
+      "corridor": -1.454906121185148,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8780310966102416,
       "primarySecondary": 0.8928691424590487,
       "taiborSlope": 0.06217308948054265,
-      "corridor": 0.0028799300724535334,
+      "corridor": 0.002720679551549983,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9178,7 +9178,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9204,7 +9204,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.82,
-    "corridorPosition": -0.0043,
+    "corridorPosition": -0.0038,
     "ncdNetIssuance": 83900,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": 6574270,
@@ -9228,14 +9228,14 @@
       "tfss": 0.9988806542770071,
       "primarySecondary": 0.40578014206108126,
       "taiborSlope": 2.803612878009071,
-      "corridor": -1.2912359425212685,
+      "corridor": -1.1889573861726532,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8768868977111737,
       "primarySecondary": 0.8894389578392781,
       "taiborSlope": 0.06423259599991966,
-      "corridor": 0.002844174235755142,
+      "corridor": 0.0026774158353822354,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9245,7 +9245,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9271,7 +9271,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.82,
-    "corridorPosition": -0.0043,
+    "corridorPosition": -0.0038,
     "ncdNetIssuance": 41700,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": 6615970,
@@ -9295,14 +9295,14 @@
       "tfss": 0.9823844071235298,
       "primarySecondary": 0.4127302905164286,
       "taiborSlope": 2.693521038803381,
-      "corridor": -1.3512568144001147,
+      "corridor": -1.2565208399035794,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8748929436589465,
       "primarySecondary": 0.8859700270826825,
       "taiborSlope": 0.06617731862201734,
-      "corridor": 0.002749292333189276,
+      "corridor": 0.0025705900749309163,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9312,7 +9312,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9338,7 +9338,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": 14150,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": 6630120,
@@ -9362,14 +9362,14 @@
       "tfss": 0.9661516279029347,
       "primarySecondary": 0.41975372477377215,
       "taiborSlope": 2.5937103640187247,
-      "corridor": -0.13538699293514508,
+      "corridor": -0.11171052348996033,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.872047464595406,
       "primarySecondary": 0.8824618932597348,
       "taiborSlope": 0.0680171036496622,
-      "corridor": 0.0026898201870922326,
+      "corridor": 0.0025064782730622923,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9379,7 +9379,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.5e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9405,7 +9405,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.823,
-    "corridorPosition": -0.0017,
+    "corridorPosition": -0.0015,
     "ncdNetIssuance": 14750,
     "ncdNetIssuance5d": null,
     "ncdOutstanding": 6644870,
@@ -9429,14 +9429,14 @@
       "tfss": 1.0529685148627332,
       "primarySecondary": 0.6855267355625133,
       "taiborSlope": 2.5026189414537914,
-      "corridor": -0.4587846673244892,
+      "corridor": -0.4195209028990147,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.870851904874617,
       "primarySecondary": 0.8799802672977005,
       "taiborSlope": 0.06976025412479199,
-      "corridor": 0.002630137301021038,
+      "corridor": 0.0024412768460149886,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9446,7 +9446,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9472,7 +9472,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": -67000,
     "ncdNetIssuance5d": 87500,
     "ncdOutstanding": 6577870,
@@ -9496,14 +9496,14 @@
       "tfss": 1.0356548179329308,
       "primarySecondary": 0.6344002899752158,
       "taiborSlope": 2.418998667499615,
-      "corridor": -0.17763306798614398,
+      "corridor": -0.15776369718683558,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8687164377121706,
       "primarySecondary": 0.8772064086253206,
       "taiborSlope": 0.07141384669656156,
-      "corridor": 0.0025661513281349736,
+      "corridor": 0.0023716905304491612,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9513,7 +9513,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9539,7 +9539,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.823,
-    "corridorPosition": -0.0017,
+    "corridorPosition": -0.0015,
     "ncdNetIssuance": -31000,
     "ncdNetIssuance5d": -27400,
     "ncdOutstanding": 6546870,
@@ -9563,14 +9563,14 @@
       "tfss": 1.018650071480059,
       "primarySecondary": 0.6401447034602231,
       "taiborSlope": 2.341838476986417,
-      "corridor": -0.4971696266824054,
+      "corridor": -0.46223941191002044,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.865638961858634,
       "primarySecondary": 0.8744116712586435,
       "taiborSlope": 0.07298396893991324,
-      "corridor": 0.002554460151708509,
+      "corridor": 0.0023580853815472133,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9580,7 +9580,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9606,7 +9606,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": -66400,
     "ncdNetIssuance5d": -135500,
     "ncdOutstanding": 6480470,
@@ -9630,14 +9630,14 @@
       "tfss": 1.00193954314699,
       "primarySecondary": 0.6459415762308571,
       "taiborSlope": 2.270309357820972,
-      "corridor": -0.18676844347415253,
+      "corridor": -0.16876112549070033,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.86161643811481,
       "primarySecondary": 0.8715958543575868,
       "taiborSlope": 0.07447590027802431,
-      "corridor": 0.0025521798961323687,
+      "corridor": 0.0023554002667628836,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9647,7 +9647,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9673,7 +9673,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": 57400,
     "ncdNetIssuance5d": -92250,
     "ncdOutstanding": 6537870,
@@ -9697,14 +9697,14 @@
       "tfss": 0.9855092683694994,
       "primarySecondary": 0.6517919941237377,
       "taiborSlope": 2.203724200431326,
-      "corridor": -0.19602353556268426,
+      "corridor": -0.1791591519732322,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.856644874236208,
       "primarySecondary": 0.868758752953507,
       "taiborSlope": 0.07589425208802043,
-      "corridor": 0.0025379605493387803,
+      "corridor": 0.0023396330137200774,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9714,7 +9714,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.5e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9740,7 +9740,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.823,
-    "corridorPosition": -0.0017,
+    "corridorPosition": -0.0015,
     "ncdNetIssuance": 87650,
     "ncdNetIssuance5d": -19350,
     "ncdOutstanding": 6625520,
@@ -9764,14 +9764,14 @@
       "tfss": 0.9693459922711831,
       "primarySecondary": 0.657697073789619,
       "taiborSlope": 2.1415079713384544,
-      "corridor": -0.5081404339860828,
+      "corridor": -0.47585944373131583,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8507193049396427,
       "primarySecondary": 0.8659001578319143,
       "taiborSlope": 0.07724307771933707,
-      "corridor": 0.0025403082435449084,
+      "corridor": 0.002341377651203572,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9781,7 +9781,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.5e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9807,7 +9807,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.82,
-    "corridorPosition": -0.0043,
+    "corridorPosition": -0.0038,
     "ncdNetIssuance": 65300,
     "ncdNetIssuance5d": 112950,
     "ncdOutstanding": 6690820,
@@ -9831,14 +9831,14 @@
       "tfss": 0.9534371165936727,
       "primarySecondary": 0.6636579638452952,
       "taiborSlope": 2.0831752123769145,
-      "corridor": -1.50615870525353,
+      "corridor": -1.435564595170723,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.843833766776034,
       "primarySecondary": 0.8630198554108314,
       "taiborSlope": 0.07852595996795506,
-      "corridor": 0.002564470786861621,
+      "corridor": 0.0023614402384985315,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9848,7 +9848,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9874,7 +9874,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.821,
-    "corridorPosition": -0.0034,
+    "corridorPosition": -0.0031,
     "ncdNetIssuance": -64900,
     "ncdNetIssuance5d": 79050,
     "ncdOutstanding": 6625920,
@@ -9898,14 +9898,14 @@
       "tfss": 1.0521476758029285,
       "primarySecondary": 0.6696758460787158,
       "taiborSlope": 2.028312829210851,
-      "corridor": -1.136327061148186,
+      "corridor": -1.120518713895196,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8387174810995175,
       "primarySecondary": 0.8601176276145793,
       "taiborSlope": 0.07974608140843027,
-      "corridor": 0.002575549563793242,
+      "corridor": 0.002370925745123387,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9915,7 +9915,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -9941,7 +9941,7 @@
     "taibor3m": 1.68322,
     "taiborSlopeBp": 30.04,
     "overnightRate": 0.822,
-    "corridorPosition": -0.0026,
+    "corridorPosition": -0.0023,
     "ncdNetIssuance": -30650,
     "ncdNetIssuance5d": 114800,
     "ncdOutstanding": 6595270,
@@ -9965,14 +9965,14 @@
       "tfss": 1.0282042846189647,
       "primarySecondary": 0.6757519367101091,
       "taiborSlope": 2.212161092406652,
-      "corridor": -0.8119818062967213,
+      "corridor": -0.7697692491673693,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.832365166693729,
       "primarySecondary": 0.8571932517427641,
       "taiborSlope": 0.08125538443697122,
-      "corridor": 0.002574975593196091,
+      "corridor": 0.002368675204037528,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -9982,7 +9982,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10008,7 +10008,7 @@
     "taibor3m": 1.683,
     "taiborSlopeBp": 30.02,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": -74820,
     "ncdNetIssuance5d": -17420,
     "ncdOutstanding": 6520450,
@@ -10032,14 +10032,14 @@
       "tfss": 1.018571558908304,
       "primarySecondary": 0.6818874877123617,
       "taiborSlope": 1.9176321735773936,
-      "corridor": -0.14612697512990874,
+      "corridor": -0.13069929364671998,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.825116515542128,
       "primarySecondary": 0.8542465003342614,
       "taiborSlope": 0.0823498212235797,
-      "corridor": 0.002571964094919592,
+      "corridor": 0.002365480776830697,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10049,7 +10049,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10099,14 +10099,14 @@
       "tfss": 1.0021755944119353,
       "primarySecondary": 0.6836607759985206,
       "taiborSlope": 1.8717360690341995,
-      "corridor": 0.20694578703330962,
+      "corridor": 0.21093617462003295,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.816788477395646,
       "primarySecondary": 0.8534934582838543,
       "taiborSlope": 0.08338960600032161,
-      "corridor": 0.0025691108492152605,
+      "corridor": 0.0023624839799574423,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10116,7 +10116,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10142,7 +10142,7 @@
     "taibor3m": 1.68322,
     "taiborSlopeBp": 29.99,
     "overnightRate": 0.824,
-    "corridorPosition": -0.0009,
+    "corridorPosition": -0.0008,
     "ncdNetIssuance": -47400,
     "ncdNetIssuance5d": -279670,
     "ncdOutstanding": 6411150,
@@ -10166,14 +10166,14 @@
       "tfss": 0.9790571179497156,
       "primarySecondary": 0.6854386733617365,
       "taiborSlope": 1.4827997131051407,
-      "corridor": -0.13770019939054784,
+      "corridor": -0.12186587124516647,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.8072076861278994,
       "primarySecondary": 0.8527385785417091,
       "taiborSlope": 0.0839627893771996,
-      "corridor": 0.0025659609419388207,
+      "corridor": 0.002359151065531836,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10183,7 +10183,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10210,7 +10210,7 @@
     "taibor3m": 1.68322,
     "taiborSlopeBp": 29.96,
     "overnightRate": 0.821,
-    "corridorPosition": -0.0034,
+    "corridorPosition": -0.0031,
     "ncdNetIssuance": -50100,
     "ncdNetIssuance5d": -264870,
     "ncdOutstanding": 6361050,
@@ -10234,14 +10234,14 @@
       "tfss": 0.9633061613548298,
       "primarySecondary": 0.6872212074979821,
       "taiborSlope": 1.1067267469277833,
-      "corridor": -1.0939560017019894,
+      "corridor": -1.0789809047975252,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7965321667597927,
       "primarySecondary": 0.8519818562230836,
       "taiborSlope": 0.08418217678872932,
-      "corridor": 0.002575514916154307,
+      "corridor": 0.0023672028441930264,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10251,7 +10251,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10278,7 +10278,7 @@
     "taibor3m": 1.68322,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.823,
-    "corridorPosition": -0.0017,
+    "corridorPosition": -0.0015,
     "ncdNetIssuance": -89850,
     "ncdNetIssuance5d": -324070,
     "ncdOutstanding": 6271200,
@@ -10302,14 +10302,14 @@
       "tfss": 0.947811222721584,
       "primarySecondary": 0.6890084063264174,
       "taiborSlope": 0.854924418226706,
-      "corridor": -0.4257502052019428,
+      "corridor": -0.39498973328536574,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.784749329183668,
       "primarySecondary": 0.85122328641393,
       "taiborSlope": 0.08421797116213767,
-      "corridor": 0.0025738879745543647,
+      "corridor": 0.002365040374332376,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10319,7 +10319,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10346,7 +10346,7 @@
     "taibor3m": 1.68322,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.818,
-    "corridorPosition": -0.006,
+    "corridorPosition": -0.0054,
     "ncdNetIssuance": -50100,
     "ncdNetIssuance5d": -299350,
     "ncdOutstanding": 6221100,
@@ -10370,14 +10370,14 @@
       "tfss": 0.9325617478776229,
       "primarySecondary": 0.6908002979917479,
       "taiborSlope": 0.8408755529818456,
-      "corridor": -2.0470195721163678,
+      "corridor": -1.9985303823386458,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7718450521368547,
       "primarySecondary": 0.8504628641706422,
       "taiborSlope": 0.08423759387721261,
-      "corridor": 0.0026184410120018617,
+      "corridor": 0.0024034327302608007,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10387,7 +10387,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10414,7 +10414,7 @@
     "taibor3m": 1.68322,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": -50000,
     "ncdNetIssuance5d": -287450,
     "ncdOutstanding": 6171100,
@@ -10438,14 +10438,14 @@
       "tfss": 0.9175478169404253,
       "primarySecondary": 0.4946833419862476,
       "taiborSlope": 0.8269918467369793,
-      "corridor": -3.1954464342196847,
+      "corridor": -3.14944816620947,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.757803593391345,
       "primarySecondary": 0.8488595249248,
       "taiborSlope": 0.08424105623480482,
-      "corridor": 0.002725753718393013,
+      "corridor": 0.0024959398975580756,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10455,7 +10455,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.5e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10482,7 +10482,7 @@
     "taibor3m": 1.68322,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": -50050,
     "ncdNetIssuance5d": -290100,
     "ncdOutstanding": 6121050,
@@ -10506,14 +10506,14 @@
       "tfss": 0.9027601210258207,
       "primarySecondary": 0.49847766123533443,
       "taiborSlope": 0.813265268547959,
-      "corridor": -3.073750264163585,
+      "corridor": -3.0389009451049582,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7426074867521404,
       "primarySecondary": 0.8472462583111372,
       "taiborSlope": 0.08422836022781556,
-      "corridor": 0.002819845223293884,
+      "corridor": 0.0025752183025047706,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10523,7 +10523,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10550,7 +10550,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.817,
-    "corridorPosition": -0.0068,
+    "corridorPosition": -0.0062,
     "ncdNetIssuance": -10600,
     "ncdNetIssuance5d": -250600,
     "ncdOutstanding": 6110450,
@@ -10574,14 +10574,14 @@
       "tfss": 0.8809626013516211,
       "primarySecondary": 0.5022923882473187,
       "taiborSlope": 0.7996880562872692,
-      "corridor": -2.097799982410326,
+      "corridor": -2.0930113399925294,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7260899947951507,
       "primarySecondary": 0.84562300751182,
       "taiborSlope": 0.08419949854693641,
-      "corridor": 0.0028720564641617585,
+      "corridor": 0.0026222186322950943,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10591,7 +10591,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10618,7 +10618,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.816,
-    "corridorPosition": -0.0077,
+    "corridorPosition": -0.0069,
     "ncdNetIssuance": -49900,
     "ncdNetIssuance5d": -210650,
     "ncdOutstanding": 6060550,
@@ -10642,14 +10642,14 @@
       "tfss": 0.8666613372616389,
       "primarySecondary": 0.5061278107017032,
       "taiborSlope": 0.7862526946787188,
-      "corridor": -2.339097349706527,
+      "corridor": -2.292472947971178,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.7083820393056324,
       "primarySecondary": 0.8439897149189002,
       "taiborSlope": 0.08415445455959074,
-      "corridor": 0.002939167966165481,
+      "corridor": 0.0026805114561715025,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10659,7 +10659,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10686,7 +10686,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.815,
-    "corridorPosition": -0.0085,
+    "corridorPosition": -0.0077,
     "ncdNetIssuance": -50050,
     "ncdNetIssuance5d": -210600,
     "ncdOutstanding": 6010500,
@@ -10710,14 +10710,14 @@
       "tfss": 0.8782022857264729,
       "primarySecondary": 0.5217302672998441,
       "taiborSlope": 0.7729518944655037,
-      "corridor": -2.5197108113626023,
+      "corridor": -2.501345379275863,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.689964910964866,
       "primarySecondary": 0.8423893102360687,
       "taiborSlope": 0.08409320226193476,
-      "corridor": 0.0030208493103025783,
+      "corridor": 0.00275385134352278,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10727,7 +10727,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10754,7 +10754,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.815,
-    "corridorPosition": -0.0085,
+    "corridorPosition": -0.0077,
     "ncdNetIssuance": -150100,
     "ncdNetIssuance5d": -310700,
     "ncdOutstanding": 5860400,
@@ -10778,14 +10778,14 @@
       "tfss": 0.8641066106590855,
       "primarySecondary": 0.419529807597981,
       "taiborSlope": 0.7597785725763682,
-      "corridor": -2.4361731055092375,
+      "corridor": -2.4197670261797546,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.6702916494374835,
       "primarySecondary": 0.8404249875641613,
       "taiborSlope": 0.0840157062035956,
-      "corridor": 0.003089545094166597,
+      "corridor": 0.002814320521902224,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10795,7 +10795,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10822,7 +10822,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": -102000,
     "ncdNetIssuance5d": -362650,
     "ncdOutstanding": 5758400,
@@ -10846,14 +10846,14 @@
       "tfss": 0.8502135891421194,
       "primarySecondary": 0.4241981091857719,
       "taiborSlope": 0.746725833164377,
-      "corridor": -2.6321578981961586,
+      "corridor": -2.612436431229085,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.649334271724376,
       "primarySecondary": 0.8384447242099831,
       "taiborSlope": 0.0839219213846352,
-      "corridor": 0.003179900417727993,
+      "corridor": 0.0028941693060742357,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10863,7 +10863,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10890,7 +10890,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -85100,
     "ncdNetIssuance5d": -437150,
     "ncdOutstanding": 5673300,
@@ -10914,14 +10914,14 @@
       "tfss": 0.8365174841437588,
       "primarySecondary": 0.4288967460711155,
       "taiborSlope": 0.7337869493975527,
-      "corridor": -3.1022639639715894,
+      "corridor": -3.0883607419095296,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.627062045908995,
       "primarySecondary": 0.836448406956459,
       "taiborSlope": 0.08381179312403877,
-      "corridor": 0.0032390323486429654,
+      "corridor": 0.0029298174952640927,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10931,7 +10931,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 2.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -10958,7 +10958,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": 222850,
     "ncdNetIssuance5d": -164400,
     "ncdOutstanding": 5896150,
@@ -10982,14 +10982,14 @@
       "tfss": 1.0006663419428095,
       "primarySecondary": -0.2320241042324896,
       "taiborSlope": 0.7209553458897073,
-      "corridor": -2.5063108068979805,
+      "corridor": -2.5094699655419554,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.607012838000612,
       "primarySecondary": 0.8339650772064728,
       "taiborSlope": 0.08368525689882429,
-      "corridor": 0.0033139678089699203,
+      "corridor": 0.002993992132402638,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -10999,7 +10999,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -11026,7 +11026,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": 199800,
     "ncdNetIssuance5d": 85450,
     "ncdOutstanding": 6095950,
@@ -11050,14 +11050,14 @@
       "tfss": 0.9862488638395674,
       "primarySecondary": -0.22341776852948575,
       "taiborSlope": 0.7082245816610073,
-      "corridor": -2.8869472391410347,
+      "corridor": -2.87929527373463,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.5854698141193255,
       "primarySecondary": 0.8314020913493051,
       "taiborSlope": 0.0835422381526588,
-      "corridor": 0.0034364442823295654,
+      "corridor": 0.0031040581636517925,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -11067,7 +11067,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -11091,7 +11091,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": 130150,
     "ncdNetIssuance5d": 365700,
     "ncdOutstanding": 6226100,
@@ -11115,14 +11115,14 @@
       "tfss": 0.9721698037534573,
       "primarySecondary": -0.41796964545154724,
       "taiborSlope": 0.6955883335241224,
-      "corridor": -2.977757408918246,
+      "corridor": -2.9936253848472845,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.56239529731894,
       "primarySecondary": 0.8292069462578222,
       "taiborSlope": 0.0833826520726384,
-      "corridor": 0.003571759506492874,
+      "corridor": 0.003227413394999503,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -11132,7 +11132,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -11156,7 +11156,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": 65300,
     "ncdNetIssuance5d": 533000,
     "ncdOutstanding": 6291400,
@@ -11180,14 +11180,14 @@
       "tfss": 0.9584286805377502,
       "primarySecondary": -0.7187921443987474,
       "taiborSlope": 0.6830403797907868,
-      "corridor": -2.8518378700452844,
+      "corridor": -2.866605175941299,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.5377475125591213,
       "primarySecondary": 0.8281253553458346,
       "taiborSlope": 0.08320640333264961,
-      "corridor": 0.0036897258818689134,
+      "corridor": 0.003334083144834074,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -11197,7 +11197,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -11221,7 +11221,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -26000,
     "ncdNetIssuance5d": 592100,
     "ncdOutstanding": 6265400,
@@ -11245,14 +11245,14 @@
       "tfss": 0.9450270495755552,
       "primarySecondary": -0.7061625660623758,
       "taiborSlope": 0.6705745841981097,
-      "corridor": -2.540291190805912,
+      "corridor": -2.5327792631318187,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.511480139888738,
       "primarySecondary": 0.8268870296009149,
       "taiborSlope": 0.08301338580146114,
-      "corridor": 0.0037879515682401927,
+      "corridor": 0.003421801020255593,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -11262,7 +11262,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -11286,7 +11286,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -173700,
     "ncdNetIssuance5d": 195550,
     "ncdOutstanding": 6091700,
@@ -11310,14 +11310,14 @@
       "tfss": 0.9319687480019231,
       "primarySecondary": -1.0986904018735104,
       "taiborSlope": 0.6581848799493514,
-      "corridor": -2.4549599649844027,
+      "corridor": -2.448486646154781,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.483541790747417,
       "primarySecondary": 0.8280312619903518,
       "taiborSlope": 0.08280348221341104,
-      "corridor": 0.003876166401513514,
+      "corridor": 0.0034997808463134114,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -11327,7 +11327,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 3.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.5e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -11351,7 +11351,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -137100,
     "ncdNetIssuance5d": -141350,
     "ncdOutstanding": 5954600,
@@ -11375,14 +11375,14 @@
       "tfss": 0.9192602068229596,
       "primarySecondary": -1.0804064841312946,
       "taiborSlope": 0.645865253766479,
-      "corridor": -2.376325021411236,
+      "corridor": -2.3707571112909402,
       "ncdNetIssuance": null
     },
     "compositeDispersion": {
       "tfss": 2.45387539159999,
       "primarySecondary": 0.828931838606503,
       "taiborSlope": 0.08257656379923364,
-      "corridor": 0.003959545340762693,
+      "corridor": 0.0035734013519645703,
       "ncdNetIssuance": null
     },
     "excludedInputs": [
@@ -11392,7 +11392,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       },
       {
         "key": "ncdNetIssuance",
@@ -11416,7 +11416,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": -16950,
     "ncdNetIssuance5d": -288450,
     "ncdOutstanding": 5937650,
@@ -11440,14 +11440,14 @@
       "tfss": 0.906910847308061,
       "primarySecondary": -1.062562447697064,
       "taiborSlope": 0.6336097298451686,
-      "corridor": -1.9000806088192848,
+      "corridor": -1.9041563616848554,
       "ncdNetIssuance": -0.8206773203361436
     },
     "compositeDispersion": {
       "tfss": 2.422417455020684,
       "primarySecondary": 0.8307747012076536,
       "taiborSlope": 0.0823324898742222,
-      "corridor": 0.0040086018621071475,
+      "corridor": 0.003616649769545782,
       "ncdNetIssuance": 253394.35469573244
     },
     "excludedInputs": [
@@ -11457,7 +11457,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.325,
@@ -11477,7 +11477,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": 12100,
     "ncdNetIssuance5d": -341650,
     "ncdOutstanding": 5949750,
@@ -11501,14 +11501,14 @@
       "tfss": 0.8940385578097999,
       "primarySecondary": -1.0452227698808267,
       "taiborSlope": 0.6214123536014857,
-      "corridor": -2.439995457267465,
+      "corridor": -2.4555271058283674,
       "ncdNetIssuance": -0.996931768421238
     },
     "compositeDispersion": {
       "tfss": 2.394564881606308,
       "primarySecondary": 0.8296476996626675,
       "taiborSlope": 0.08207110738053118,
-      "corridor": 0.004099734408741893,
+      "corridor": 0.003698798509876777,
       "ncdNetIssuance": 253508.46784782456
     },
     "excludedInputs": [
@@ -11518,7 +11518,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.383,
@@ -11538,7 +11538,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.81,
-    "corridorPosition": -0.0128,
+    "corridorPosition": -0.0115,
     "ncdNetIssuance": -3500,
     "ncdNetIssuance5d": -319150,
     "ncdOutstanding": 5946250,
@@ -11562,14 +11562,14 @@
       "tfss": 0.8813036247061976,
       "primarySecondary": -1.0282016277505603,
       "taiborSlope": 0.6092671750910031,
-      "corridor": -2.56302224428927,
+      "corridor": -2.5497269946492858,
       "ncdNetIssuance": -0.8825728323679755
     },
     "compositeDispersion": {
       "tfss": 2.366191712905408,
       "primarySecondary": 0.8282260116591903,
       "taiborSlope": 0.08179225037998555,
-      "corridor": 0.004209548586909951,
+      "corridor": 0.0037961580541676903,
       "ncdNetIssuance": 252711.08436635917
     },
     "excludedInputs": [
@@ -11579,7 +11579,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.343,
@@ -11599,7 +11599,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": -50350,
     "ncdNetIssuance5d": -195800,
     "ncdOutstanding": 5895900,
@@ -11623,14 +11623,14 @@
       "tfss": 0.8688774687061723,
       "primarySecondary": -1.2840263543365156,
       "taiborSlope": 0.5971682319748762,
-      "corridor": -1.8986966233210536,
+      "corridor": -1.8975254349655126,
       "ncdNetIssuance": -0.38753071275417056
     },
     "compositeDispersion": {
       "tfss": 2.336156024802757,
       "primarySecondary": 0.8287083280959324,
       "taiborSlope": 0.08149573949327397,
-      "corridor": 0.004260817605421132,
+      "corridor": 0.003840967398397902,
       "ncdNetIssuance": 249438.68533194397
     },
     "excludedInputs": [
@@ -11640,7 +11640,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.268,
@@ -11660,7 +11660,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -72000,
     "ncdNetIssuance5d": -130700,
     "ncdOutstanding": 5823900,
@@ -11684,14 +11684,14 @@
       "tfss": 0.8567694382959494,
       "primarySecondary": -1.2616038538547976,
       "taiborSlope": 0.5851095318972498,
-      "corridor": -2.053313239906783,
+      "corridor": -2.0495124648715164,
       "ncdNetIssuance": -0.12464054270262916
     },
     "compositeDispersion": {
       "tfss": 2.304392809879042,
       "primarySecondary": 0.8326702528612397,
       "taiborSlope": 0.08118138128084965,
-      "corridor": 0.004336893089144193,
+      "corridor": 0.003909466342524685,
       "ncdNetIssuance": 245800.9572292732
     },
     "excludedInputs": [
@@ -11701,7 +11701,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 3.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.176,
@@ -11721,7 +11721,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": -3900,
     "ncdNetIssuance5d": -117650,
     "ncdOutstanding": 5820000,
@@ -11745,14 +11745,14 @@
       "tfss": 0.8446400271469465,
       "primarySecondary": -1.2397182226613852,
       "taiborSlope": 0.5730850341264,
-      "corridor": -1.80322658814692,
+      "corridor": -1.8024267805245011,
       "ncdNetIssuance": -0.07051411526817566
     },
     "compositeDispersion": {
       "tfss": 2.273059060617553,
       "primarySecondary": 0.8355393301468349,
       "taiborSlope": 0.0808489675602328,
-      "corridor": 0.004387967686374487,
+      "corridor": 0.003954853206996296,
       "ncdNetIssuance": 242281.78499172305
     },
     "excludedInputs": [
@@ -11762,7 +11762,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.155,
@@ -11782,7 +11782,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -11500,
     "ncdNetIssuance5d": -141250,
     "ncdOutstanding": 5808500,
@@ -11806,14 +11806,14 @@
       "tfss": 0.8320042702971485,
       "primarySecondary": -1.2188063595366225,
       "taiborSlope": 0.5610886302964415,
-      "corridor": -1.9576545896808804,
+      "corridor": -1.9543220520266433,
       "ncdNetIssuance": -0.165507883589426
     },
     "compositeDispersion": {
       "tfss": 2.2454812633746606,
       "primarySecondary": 0.8398927841628894,
       "taiborSlope": 0.08049827465369833,
-      "corridor": 0.004450478672757198,
+      "corridor": 0.004010342098873861,
       "ncdNetIssuance": 238986.60177897237
     },
     "excludedInputs": [
@@ -11823,7 +11823,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.5e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.184,
@@ -11843,7 +11843,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": -9200,
     "ncdNetIssuance5d": -146950,
     "ncdOutstanding": 5799300,
@@ -11867,14 +11867,14 @@
       "tfss": 0.8196259899586311,
       "primarySecondary": -1.2003425617667922,
       "taiborSlope": 0.5491141240710243,
-      "corridor": -2.07946213466845,
+      "corridor": -2.0949944053992464,
       "ncdNetIssuance": -0.18669172608209522
     },
     "compositeDispersion": {
       "tfss": 2.2163564303579153,
       "primarySecondary": 0.8449671221414476,
       "taiborSlope": 0.08012906255951517,
-      "corridor": 0.004523204907904227,
+      "corridor": 0.004076383200828892,
       "ncdNetIssuance": 235849.12949874916
     },
     "excludedInputs": [
@@ -11884,7 +11884,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.5e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.189,
@@ -11904,7 +11904,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.81,
-    "corridorPosition": -0.0128,
+    "corridorPosition": -0.0115,
     "ncdNetIssuance": 25100,
     "ncdNetIssuance5d": -71500,
     "ncdOutstanding": 5824400,
@@ -11928,14 +11928,14 @@
       "tfss": 0.8075120436785521,
       "primarySecondary": -1.1880590229406172,
       "taiborSlope": 0.5371552095272288,
-      "corridor": -2.2108383927312945,
+      "corridor": -2.1999475919442237,
       "ncdNetIssuance": 0.13142096032319975
     },
     "compositeDispersion": {
       "tfss": 2.1856227166924813,
       "primarySecondary": 0.8492844046607707,
       "taiborSlope": 0.07974107403897264,
-      "corridor": 0.004616649819463845,
+      "corridor": 0.004159947582468906,
       "ncdNetIssuance": 232779.4987034307
     },
     "excludedInputs": [
@@ -11945,7 +11945,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.083,
@@ -11965,7 +11965,7 @@
     "taibor3m": 1.68344,
     "taiborSlopeBp": 29.94,
     "overnightRate": 0.81,
-    "corridorPosition": -0.0128,
+    "corridorPosition": -0.0115,
     "ncdNetIssuance": 500,
     "ncdNetIssuance5d": 1000,
     "ncdOutstanding": 5824900,
@@ -11989,14 +11989,14 @@
       "tfss": 0.7956720527667458,
       "primarySecondary": -1.1890171625818688,
       "taiborSlope": 0.525205448033917,
-      "corridor": -2.1494455384085684,
+      "corridor": -2.139761007546794,
       "ncdNetIssuance": 0.436064608409179
     },
     "compositeDispersion": {
       "tfss": 2.153211230735775,
       "primarySecondary": 0.8488803737211088,
       "taiborSlope": 0.07933403361035495,
-      "corridor": 0.004708966329130937,
+      "corridor": 0.004242296204101423,
       "ncdNetIssuance": 230352.8330702372
     },
     "excludedInputs": [
@@ -12006,7 +12006,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": 0.014,
@@ -12026,7 +12026,7 @@
     "taibor3m": 1.68367,
     "taiborSlopeBp": 29.95,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": 1450,
     "ncdNetIssuance5d": 6350,
     "ncdOutstanding": 5826350,
@@ -12050,14 +12050,14 @@
       "tfss": 0.7701502188448691,
       "primarySecondary": -1.1899766682144675,
       "taiborSlope": 0.6385442103577232,
-      "corridor": -1.9099357824079592,
+      "corridor": -1.925507824695532,
       "ncdNetIssuance": 0.45232125809662804
     },
     "compositeDispersion": {
       "tfss": 2.118850703932573,
       "primarySecondary": 0.8484760194345835,
       "taiborSlope": 0.07895563979574598,
-      "corridor": 0.0047763385994573975,
+      "corridor": 0.004304059372654301,
       "ncdNetIssuance": 228054.1720149787
     },
     "excludedInputs": [
@@ -12067,7 +12067,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": 0.011,
@@ -12087,7 +12087,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.96,
     "overnightRate": 0.81,
-    "corridorPosition": -0.0128,
+    "corridorPosition": -0.0115,
     "ncdNetIssuance": 4600,
     "ncdNetIssuance5d": 22450,
     "ncdOutstanding": 5830950,
@@ -12111,14 +12111,14 @@
       "tfss": 0.7541084597208622,
       "primarySecondary": -1.199773236768639,
       "taiborSlope": 0.7515726984828096,
-      "corridor": -2.0451927982325593,
+      "corridor": -2.0356471207948097,
       "ncdNetIssuance": 0.5147882967550257
     },
     "compositeDispersion": {
       "tfss": 2.0825916746528423,
       "primarySecondary": 0.8441178457419322,
       "taiborSlope": 0.07861293185955848,
-      "corridor": 0.004862214787407986,
+      "corridor": 0.004380670848549722,
       "ncdNetIssuance": 226005.76331008767
     },
     "excludedInputs": [
@@ -12128,7 +12128,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": 0.023,
@@ -12148,7 +12148,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.96,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": 3000,
     "ncdNetIssuance5d": 34650,
     "ncdOutstanding": 5833950,
@@ -12172,14 +12172,14 @@
       "tfss": 0.7430862480730818,
       "primarySecondary": -1.2097203815600581,
       "taiborSlope": 0.7380568381668012,
-      "corridor": -1.818372996953447,
+      "corridor": -1.8332675047035862,
       "ncdNetIssuance": 0.559805595864367
     },
     "compositeDispersion": {
       "tfss": 2.044401535630633,
       "primarySecondary": 0.8397257323409566,
       "taiborSlope": 0.07824600628786141,
-      "corridor": 0.004931148164699801,
+      "corridor": 0.004443795924907243,
       "ncdNetIssuance": 224157.32307171676
     },
     "excludedInputs": [
@@ -12189,7 +12189,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 4.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": 0.031,
@@ -12209,7 +12209,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.96,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": 45500,
     "ncdNetIssuance5d": 55050,
     "ncdOutstanding": 5879450,
@@ -12233,14 +12233,14 @@
       "tfss": 0.732389672266905,
       "primarySecondary": -1.2198224721818416,
       "taiborSlope": 0.7246421425568138,
-      "corridor": -1.6223599396500832,
+      "corridor": -1.6195483856043595,
       "ncdNetIssuance": 0.6400563853621747
     },
     "compositeDispersion": {
       "tfss": 2.004169896047294,
       "primarySecondary": 0.8352991438534002,
       "taiborSlope": 0.07785452067085714,
-      "corridor": 0.004968071389717878,
+      "corridor": 0.004477071137721873,
       "ncdNetIssuance": 222623.91833570652
     },
     "excludedInputs": [
@@ -12250,7 +12250,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.5e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": 0.051,
@@ -12270,7 +12270,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.96,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": 87350,
     "ncdNetIssuance5d": 141900,
     "ncdOutstanding": 5966800,
@@ -12294,14 +12294,14 @@
       "tfss": 0.7220515975782117,
       "primarySecondary": -1.2300840585885742,
       "taiborSlope": 0.7113208038331867,
-      "corridor": -1.414668423786569,
+      "corridor": -1.4143224456804202,
       "ncdNetIssuance": 1.0063384273083937
     },
     "compositeDispersion": {
       "tfss": 1.9617711597771361,
       "primarySecondary": 0.8308375292438347,
       "taiborSlope": 0.07743810252209349,
-      "corridor": 0.005006473517690204,
+      "corridor": 0.004511583163246455,
       "ncdNetIssuance": 222717.86446038267
     },
     "excludedInputs": [
@@ -12311,7 +12311,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.0e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.5e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": 0.166,
@@ -12331,7 +12331,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.96,
     "overnightRate": 0.809,
-    "corridorPosition": -0.0136,
+    "corridorPosition": -0.0123,
     "ncdNetIssuance": -113500,
     "ncdNetIssuance5d": 26950,
     "ncdOutstanding": 5853300,
@@ -12355,14 +12355,14 @@
       "tfss": 0.7121141568544197,
       "primarySecondary": -1.2405098808245618,
       "taiborSlope": 0.6980850634307815,
-      "corridor": -2.038147336729576,
+      "corridor": -2.045315231873094,
       "ncdNetIssuance": 0.48344801201318743
     },
     "compositeDispersion": {
       "tfss": 1.9170615462791547,
       "primarySecondary": 0.8263403211685181,
       "taiborSlope": 0.07699634731596063,
-      "corridor": 0.005094495940609718,
+      "corridor": 0.004591386788203418,
       "ncdNetIssuance": 220816.57320047336
     },
     "excludedInputs": [
@@ -12372,7 +12372,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.015,
@@ -12392,7 +12392,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": 111350,
     "ncdNetIssuance5d": 133700,
     "ncdOutstanding": 5964650,
@@ -12416,14 +12416,14 @@
       "tfss": 0.7026315247234617,
       "primarySecondary": -1.2511048794023758,
       "taiborSlope": 0.8138438695960368,
-      "corridor": -1.6689478866668703,
+      "corridor": -1.6825262442940814,
       "ncdNetIssuance": 0.946741671595738
     },
     "compositeDispersion": {
       "tfss": 1.8698753003579938,
       "primarySecondary": 0.8218069352888727,
       "taiborSlope": 0.07659126727129051,
-      "corridor": 0.005134971600051292,
+      "corridor": 0.004628952065232716,
       "ncdNetIssuance": 220611.34815128738
     },
     "excludedInputs": [
@@ -12433,7 +12433,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.1e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": 0.133,
@@ -12453,7 +12453,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": -96600,
     "ncdNetIssuance5d": 34100,
     "ncdOutstanding": 5868050,
@@ -12477,14 +12477,14 @@
       "tfss": 0.693400813184593,
       "primarySecondary": -1.2618742063836437,
       "taiborSlope": 0.7998754990232966,
-      "corridor": -1.3142773810272854,
+      "corridor": -1.3132820845858872,
       "ncdNetIssuance": 0.4886982394537017
     },
     "compositeDispersion": {
       "tfss": 1.821577519547885,
       "primarySecondary": 0.8172367695472353,
       "taiborSlope": 0.07615768546611425,
-      "corridor": 0.0051517536793039935,
+      "corridor": 0.00464421675910541,
       "ncdNetIssuance": 218820.5837657498
     },
     "excludedInputs": [
@@ -12494,7 +12494,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.6e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.027,
@@ -12514,7 +12514,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": 34000,
     "ncdNetIssuance5d": 22600,
     "ncdOutstanding": 5902050,
@@ -12538,14 +12538,14 @@
       "tfss": 0.6847369102248136,
       "primarySecondary": -1.2728232372191095,
       "taiborSlope": 0.7860481123239699,
-      "corridor": -1.460671058160487,
+      "corridor": -1.4573441767904878,
       "ncdNetIssuance": 0.43072406812695174
     },
     "compositeDispersion": {
       "tfss": 1.7705096880716447,
       "primarySecondary": 0.8126292034022796,
       "taiborSlope": 0.0756951121275347,
-      "corridor": 0.005183119971492932,
+      "corridor": 0.004672311987181031,
       "ncdNetIssuance": 216957.82810490672
     },
     "excludedInputs": [
@@ -12555,7 +12555,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.052,
@@ -12575,7 +12575,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": -81950,
     "ncdNetIssuance5d": -146700,
     "ncdOutstanding": 5820100,
@@ -12599,14 +12599,14 @@
       "tfss": 0.6767459224952038,
       "primarySecondary": -1.283957583410191,
       "taiborSlope": 0.7723538136914812,
-      "corridor": -1.264767871862651,
+      "corridor": -1.263870000253815,
       "ncdNetIssuance": -0.3455952883893103
     },
     "compositeDispersion": {
       "tfss": 1.7164245763763952,
       "primarySecondary": 0.807983597021349,
       "taiborSlope": 0.07520301227713945,
-      "corridor": 0.005195946871253484,
+      "corridor": 0.0046840260460420165,
       "ncdNetIssuance": 215000.21476215264
     },
     "excludedInputs": [
@@ -12616,7 +12616,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.318,
@@ -12636,7 +12636,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -72550,
     "ncdNetIssuance5d": -105750,
     "ncdOutstanding": 5747550,
@@ -12660,14 +12660,14 @@
       "tfss": 0.6695691242773018,
       "primarySecondary": -1.2952831060603476,
       "taiborSlope": 0.7587849215863789,
-      "corridor": -1.4117822504992945,
+      "corridor": -1.4085419474783658,
       "ncdNetIssuance": -0.15353427943552125
     },
     "compositeDispersion": {
       "tfss": 1.6590271161805112,
       "primarySecondary": 0.8032992904266756,
       "taiborSlope": 0.074680802233387,
-      "corridor": 0.00521681016842029,
+      "corridor": 0.0047028536697295694,
       "ncdNetIssuance": 212890.5682833319
     },
     "excludedInputs": [
@@ -12677,7 +12677,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.26,
@@ -12697,7 +12697,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.809,
-    "corridorPosition": -0.0136,
+    "corridorPosition": -0.0123,
     "ncdNetIssuance": -3850,
     "ncdNetIssuance5d": -220950,
     "ncdOutstanding": 5743700,
@@ -12721,14 +12721,14 @@
       "tfss": 0.6633977427185248,
       "primarySecondary": -1.3068059303912103,
       "taiborSlope": 0.7453339500036898,
-      "corridor": -1.8462908531879998,
+      "corridor": -1.8525788564561516,
       "ncdNetIssuance": -0.6845822321715554
     },
     "compositeDispersion": {
       "tfss": 1.5979604166109858,
       "primarySecondary": 0.7985756025922375,
       "taiborSlope": 0.07412784564520977,
-      "corridor": 0.005281760806986837,
+      "corridor": 0.004761830588708041,
       "ncdNetIssuance": 211787.9601547569
     },
     "excludedInputs": [
@@ -12738,7 +12738,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.443,
@@ -12758,7 +12758,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": 32200,
     "ncdNetIssuance5d": -92150,
     "ncdOutstanding": 5775900,
@@ -12782,14 +12782,14 @@
       "tfss": 0.6584959285913672,
       "primarySecondary": -1.3185324613058005,
       "taiborSlope": 0.7319935912025125,
-      "corridor": -1.4957271412786286,
+      "corridor": -1.5084280960325973,
       "ncdNetIssuance": -0.07568410158209202
     },
     "compositeDispersion": {
       "tfss": 1.5327859892655882,
       "primarySecondary": 0.7938118304876947,
       "taiborSlope": 0.07354344898690109,
-      "corridor": 0.005307340566506815,
+      "corridor": 0.004785887166683125,
       "ncdNetIssuance": 209753.4312775176
     },
     "excludedInputs": [
@@ -12799,7 +12799,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.245,
@@ -12819,7 +12819,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": 750,
     "ncdNetIssuance5d": -125400,
     "ncdOutstanding": 5776650,
@@ -12843,14 +12843,14 @@
       "tfss": 0.6552377700744839,
       "primarySecondary": -1.3304694000893371,
       "taiborSlope": 0.7187566999595438,
-      "corridor": -1.1555534154061058,
+      "corridor": -1.1542768049562437,
       "ncdNetIssuance": -0.23186361907674283
     },
     "compositeDispersion": {
       "tfss": 1.4629549411113867,
       "primarySecondary": 0.7890072480655683,
       "taiborSlope": 0.07292685643087138,
-      "corridor": 0.005318519465561403,
+      "corridor": 0.004795932231821279,
       "ncdNetIssuance": 207872.68567387637
     },
     "excludedInputs": [
@@ -12860,7 +12860,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.302,
@@ -12880,7 +12880,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": 21350,
     "ncdNetIssuance5d": -22100,
     "ncdOutstanding": 5798000,
@@ -12904,14 +12904,14 @@
       "tfss": 0.6541695898563429,
       "primarySecondary": -1.3426237623472994,
       "taiborSlope": 0.7056162794635412,
-      "corridor": -1.3017560899570764,
+      "corridor": -1.2981440583975024,
       "ncdNetIssuance": 0.2624386103690878
     },
     "compositeDispersion": {
       "tfss": 1.387764499313755,
       "primarySecondary": 0.7841611051875053,
       "taiborSlope": 0.0722772439983709,
-      "corridor": 0.005352385177034005,
+      "corridor": 0.004826120767932218,
       "ncdNetIssuance": 206072.88464689892
     },
     "excludedInputs": [
@@ -12921,7 +12921,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.142,
@@ -12941,7 +12941,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": 23750,
     "ncdNetIssuance5d": 74200,
     "ncdOutstanding": 5821750,
@@ -12965,14 +12965,14 @@
       "tfss": 0.6561204971107101,
       "primarySecondary": -1.9737014274063283,
       "taiborSlope": 0.692565469048608,
-      "corridor": -1.424922580420749,
+      "corridor": -1.4372173310771,
       "ncdNetIssuance": 0.7196090961392704
     },
     "compositeDispersion": {
       "tfss": 1.3062895262494019,
       "primarySecondary": 0.7862131416903871,
       "taiborSlope": 0.07159371286797653,
-      "corridor": 0.005371636867742356,
+      "corridor": 0.004844430866125213,
       "ncdNetIssuance": 205177.0517068306
     },
     "excludedInputs": [
@@ -12982,7 +12982,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.199,
@@ -13002,7 +13002,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -47900,
     "ncdNetIssuance5d": 30150,
     "ncdOutstanding": 5773850,
@@ -13026,14 +13026,14 @@
       "tfss": 0.7647574004254644,
       "primarySecondary": -2.0262134452202387,
       "taiborSlope": 0.6795975340591676,
-      "corridor": -1.2542776300624034,
+      "corridor": -1.2504368576541454,
       "ncdNetIssuance": 0.4992528432711144
     },
     "compositeDispersion": {
       "tfss": 1.2251161821322178,
       "primarySecondary": 0.7857020215493071,
       "taiborSlope": 0.07087528169648134,
-      "corridor": 0.005379590481625902,
+      "corridor": 0.004851637753263211,
       "ncdNetIssuance": 203799.182718562
     },
     "excludedInputs": [
@@ -13043,7 +13043,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.254,
@@ -13063,7 +13063,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": 0,
     "ncdNetIssuance5d": -2050,
     "ncdOutstanding": 5773850,
@@ -13087,14 +13087,14 @@
       "tfss": 0.7806207589557128,
       "primarySecondary": -2.0335159322350482,
       "taiborSlope": 0.6667058582711529,
-      "corridor": -1.0689259627550873,
+      "corridor": -1.0675177394030433,
       "ncdNetIssuance": 0.3379024677177519
     },
     "compositeDispersion": {
       "tfss": 1.1359549305173469,
       "primarySecondary": 0.7834132539017263,
       "taiborSlope": 0.07012087777545309,
-      "corridor": 0.005383908895960261,
+      "corridor": 0.004855500889598198,
       "ncdNetIssuance": 202209.8075931469
     },
     "excludedInputs": [
@@ -13104,7 +13104,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.305,
@@ -13124,7 +13124,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": -250,
     "ncdNetIssuance5d": -3050,
     "ncdOutstanding": 5773600,
@@ -13148,14 +13148,14 @@
       "tfss": 0.8069311068880778,
       "primarySecondary": -2.040882660750448,
       "taiborSlope": 0.6538839394667595,
-      "corridor": -1.0518202690444172,
+      "corridor": -1.0504081033046668,
       "ncdNetIssuance": 0.32975931102356315
     },
     "compositeDispersion": {
       "tfss": 1.0367469120871406,
       "primarySecondary": 0.7811162774445877,
       "taiborSlope": 0.06932932680731585,
-      "corridor": 0.0053700556069953545,
+      "corridor": 0.004843355629106748,
       "ncdNetIssuance": 200650.52630346158
     },
     "excludedInputs": [
@@ -13165,7 +13165,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.301,
@@ -13185,7 +13185,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": 1050,
     "ncdNetIssuance5d": -23350,
     "ncdOutstanding": 5774650,
@@ -13209,14 +13209,14 @@
       "tfss": 0.8515497815539503,
       "primarySecondary": -2.048314623140994,
       "taiborSlope": 0.6409655304342898,
-      "corridor": -1.199131771647307,
+      "corridor": -1.195358893557616,
       "ncdNetIssuance": 0.22654261916169616
     },
     "compositeDispersion": {
       "tfss": 0.9233165424165227,
       "primarySecondary": 0.7788110195462494,
       "taiborSlope": 0.06864643714959562,
-      "corridor": 0.005371942282721297,
+      "corridor": 0.004845127850623643,
       "ncdNetIssuance": 199030.90737493822
     },
     "excludedInputs": [
@@ -13226,7 +13226,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.323,
@@ -13246,7 +13246,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": -95900,
     "ncdNetIssuance5d": -143000,
     "ncdOutstanding": 5678750,
@@ -13270,14 +13270,14 @@
       "tfss": 0.8565411359211088,
       "primarySecondary": -3.235297196164285,
       "taiborSlope": 0.6280927428393748,
-      "corridor": -1.015165016647324,
+      "corridor": -1.0138075703818497,
       "ncdNetIssuance": -0.371051648021188
     },
     "compositeDispersion": {
       "tfss": 0.8796035999560009,
       "primarySecondary": 0.814788618634034,
       "taiborSlope": 0.06793052005951077,
-      "corridor": 0.0053538093914520316,
+      "corridor": 0.0048291544434702965,
       "ncdNetIssuance": 197596.0320465863
     },
     "excludedInputs": [
@@ -13287,7 +13287,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.917,
@@ -13307,7 +13307,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": 17050,
     "ncdNetIssuance5d": -78050,
     "ncdOutstanding": 5695800,
@@ -13331,14 +13331,14 @@
       "tfss": 0.8657659335542889,
       "primarySecondary": -3.083039087818881,
       "taiborSlope": 0.615257719656671,
-      "corridor": -0.9986763252209919,
+      "corridor": -0.9973359504613918,
       "ncdNetIssuance": -0.04200152651273272
     },
     "compositeDispersion": {
       "tfss": 0.8323073308913942,
       "primarySecondary": 0.8488107325677635,
       "taiborSlope": 0.06718051966323461,
-      "corridor": 0.00536460098702597,
+      "corridor": 0.004838723933596084,
       "ncdNetIssuance": 195972.5806272386
     },
     "excludedInputs": [
@@ -13348,7 +13348,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.753,
@@ -13368,7 +13368,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -84550,
     "ncdNetIssuance5d": -162600,
     "ncdOutstanding": 5611250,
@@ -13392,14 +13392,14 @@
       "tfss": 0.8808535106160046,
       "primarySecondary": -2.948290166357737,
       "taiborSlope": 0.6024524548068189,
-      "corridor": -1.1468276138040623,
+      "corridor": -1.1431339545956511,
       "ncdNetIssuance": -0.468759278403175
     },
     "compositeDispersion": {
       "tfss": 0.7807768167024448,
       "primarySecondary": 0.8811039122411547,
       "taiborSlope": 0.06639528095680716,
-      "corridor": 0.0053822387303054465,
+      "corridor": 0.004854345061099612,
       "ncdNetIssuance": 194736.79055551798
     },
     "excludedInputs": [
@@ -13409,7 +13409,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.845,
@@ -13429,7 +13429,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": -45700,
     "ncdNetIssuance5d": -208050,
     "ncdOutstanding": 5565550,
@@ -13453,14 +13453,14 @@
       "tfss": 0.9048034781901858,
       "primarySecondary": -2.827853325901803,
       "taiborSlope": 0.5896687571283006,
-      "corridor": -0.8309739170090996,
+      "corridor": -0.8341324351074137,
       "ncdNetIssuance": -0.6938467002395392
     },
     "compositeDispersion": {
       "tfss": 0.7237299028105878,
       "primarySecondary": 0.9118518664722304,
       "taiborSlope": 0.06557353802326749,
-      "corridor": 0.005382238730305449,
+      "corridor": 0.0048543450610996144,
       "ncdNetIssuance": 193939.50517863614
     },
     "excludedInputs": [
@@ -13470,7 +13470,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.9e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.872,
@@ -13490,7 +13490,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": -22550,
     "ncdNetIssuance5d": -231650,
     "ncdOutstanding": 5543000,
@@ -13514,14 +13514,14 @@
       "tfss": 0.9435246266460114,
       "primarySecondary": -2.7192947493251167,
       "taiborSlope": 0.5768946311438541,
-      "corridor": -0.8167236646616813,
+      "corridor": -0.819848292406996,
       "ncdNetIssuance": -0.8049658438052211
     },
     "compositeDispersion": {
       "tfss": 0.6588769907113836,
       "primarySecondary": 0.9412060488484392,
       "taiborSlope": 0.06500320504918723,
-      "corridor": 0.005362891011385556,
+      "corridor": 0.004837277054868322,
       "ncdNetIssuance": 193415.6212318411
     },
     "excludedInputs": [
@@ -13531,7 +13531,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.4e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.86,
@@ -13551,7 +13551,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": -1450,
     "ncdNetIssuance5d": -137200,
     "ncdOutstanding": 5541550,
@@ -13575,14 +13575,14 @@
       "tfss": 0.968837320321283,
       "primarySecondary": -2.9406278470980536,
       "taiborSlope": 0.5645924019896114,
-      "corridor": -0.9505065935639073,
+      "corridor": -0.9491574293703141,
       "ncdNetIssuance": -0.3139520419803232
     },
     "compositeDispersion": {
       "tfss": 0.6131060267196866,
       "primarySecondary": 0.9766055014976912,
       "taiborSlope": 0.06464840807527042,
-      "corridor": 0.005337504618785403,
+      "corridor": 0.004814796638142328,
       "ncdNetIssuance": 192070.0016805387
     },
     "excludedInputs": [
@@ -13592,7 +13592,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.762,
@@ -13612,7 +13612,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": 100000,
     "ncdNetIssuance5d": -54250,
     "ncdOutstanding": 5641550,
@@ -13636,14 +13636,14 @@
       "tfss": 1.0072255923959714,
       "primarySecondary": -2.8159247468082493,
       "taiborSlope": 0.5518214359793048,
-      "corridor": -0.9347648319045458,
+      "corridor": -0.9334336533467313,
       "ncdNetIssuance": 0.11701266784093993
     },
     "compositeDispersion": {
       "tfss": 0.5622705951961412,
       "primarySecondary": 1.0104140755980533,
       "taiborSlope": 0.06403037473643979,
-      "corridor": 0.005328434664347703,
+      "corridor": 0.004806626213422005,
       "ncdNetIssuance": 190629.45079059424
     },
     "excludedInputs": [
@@ -13653,7 +13653,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.564,
@@ -13673,7 +13673,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.81,
-    "corridorPosition": -0.0128,
+    "corridorPosition": -0.0115,
     "ncdNetIssuance": -89350,
     "ncdNetIssuance5d": -59050,
     "ncdOutstanding": 5552200,
@@ -13697,14 +13697,14 @@
       "tfss": 1.0622707834285847,
       "primarySecondary": -2.7038912247562523,
       "taiborSlope": 0.5390352431227565,
-      "corridor": -1.3984274702323294,
+      "corridor": -1.3878891831878704,
       "ncdNetIssuance": 0.09113929542413902
     },
     "compositeDispersion": {
       "tfss": 0.5075604780603882,
       "primarySecondary": 1.0424790665364307,
       "taiborSlope": 0.06338484747073946,
-      "corridor": 0.005334563399816958,
+      "corridor": 0.004811863522124827,
       "ncdNetIssuance": 189213.4017401627
     },
     "excludedInputs": [
@@ -13714,7 +13714,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.517,
@@ -13734,7 +13734,7 @@
     "taibor3m": 1.68333,
     "taiborSlopeBp": 29.92,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": 189050,
     "ncdNetIssuance5d": 175700,
     "ncdOutstanding": 5741250,
@@ -13758,14 +13758,14 @@
       "tfss": 1.1964990749736573,
       "primarySecondary": -2.6056832645702364,
       "taiborSlope": -0.2627751689627328,
-      "corridor": -0.7475432291090306,
+      "corridor": -0.7508678334397665,
       "ncdNetIssuance": 1.3050621069733084
     },
     "compositeDispersion": {
       "tfss": 0.47395217028960124,
       "primarySecondary": 1.0733908854911878,
       "taiborSlope": 0.06279132105633718,
-      "corridor": 0.005316303475055659,
+      "corridor": 0.004795562112226493,
       "ncdNetIssuance": 190250.69325172997
     },
     "excludedInputs": [
@@ -13775,7 +13775,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.035,
@@ -13795,7 +13795,7 @@
     "taibor3m": 1.68367,
     "taiborSlopeBp": 29.96,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": 350,
     "ncdNetIssuance5d": 198600,
     "ncdOutstanding": 5741600,
@@ -13819,14 +13819,14 @@
       "tfss": 1.1156944300115643,
       "primarySecondary": -2.512919835991215,
       "taiborSlope": 0.3630554247908482,
-      "corridor": -0.8830033733016991,
+      "corridor": -0.8818293854872068,
       "ncdNetIssuance": 1.3946770978004417
     },
     "compositeDispersion": {
       "tfss": 0.45778663607259973,
       "primarySecondary": 1.102336530461043,
       "taiborSlope": 0.06243307527976578,
-      "corridor": 0.005301980499985096,
+      "corridor": 0.004782671194008638,
       "ncdNetIssuance": 191627.6506394707
     },
     "excludedInputs": [
@@ -13836,7 +13836,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.001,
@@ -13856,7 +13856,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": -29850,
     "ncdNetIssuance5d": 170200,
     "ncdOutstanding": 5711750,
@@ -13880,14 +13880,14 @@
       "tfss": 1.0829177396575744,
       "primarySecondary": -2.428061043578035,
       "taiborSlope": 0.5112924161808126,
-      "corridor": -0.7188111544777441,
+      "corridor": -0.7221347219857236,
       "ncdNetIssuance": 1.2240281166910354
     },
     "compositeDispersion": {
       "tfss": 0.45094222344873575,
       "primarySecondary": 1.130394424771971,
       "taiborSlope": 0.06209753752498305,
-      "corridor": 0.005280710113758902,
+      "corridor": 0.0047636540596479055,
       "ncdNetIssuance": 192353.7746893596
     },
     "excludedInputs": [
@@ -13897,7 +13897,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.04,
@@ -13917,7 +13917,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.813,
-    "corridorPosition": -0.0102,
+    "corridorPosition": -0.0092,
     "ncdNetIssuance": 2600,
     "ncdNetIssuance5d": 72800,
     "ncdOutstanding": 5714350,
@@ -13941,14 +13941,14 @@
       "tfss": 1.0730175204396035,
       "primarySecondary": -2.352848534734635,
       "taiborSlope": 0.49935297467775974,
-      "corridor": -0.8558097735613887,
+      "corridor": -0.854585915851206,
       "ncdNetIssuance": 0.7100268312213598
     },
     "compositeDispersion": {
       "tfss": 0.4434534611683873,
       "primarySecondary": 1.157497657185055,
       "taiborSlope": 0.06174656985524702,
-      "corridor": 0.005254282909102717,
+      "corridor": 0.004740112442993546,
       "ncdNetIssuance": 191685.8725492654
     },
     "excludedInputs": [
@@ -13958,7 +13958,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.3e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.19,
@@ -13980,7 +13980,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": -6000,
     "ncdNetIssuance5d": 156150,
     "ncdOutstanding": 5708350,
@@ -14004,14 +14004,14 @@
       "tfss": 1.0639664560853763,
       "primarySecondary": -2.283008266093165,
       "taiborSlope": 0.48663125680586133,
-      "corridor": -1.010933434800012,
+      "corridor": -1.007217666045206,
       "ncdNetIssuance": 1.1266659954830927
     },
     "compositeDispersion": {
       "tfss": 0.43547738811051445,
       "primarySecondary": 1.1835991602828306,
       "taiborSlope": 0.061134585138038,
-      "corridor": 0.0052327876573263175,
+      "corridor": 0.004720925933190085,
       "ncdNetIssuance": 192074.81856579575
     },
     "excludedInputs": [
@@ -14021,7 +14021,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.031,
@@ -14043,7 +14043,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.814,
-    "corridorPosition": -0.0094,
+    "corridorPosition": -0.0085,
     "ncdNetIssuance": 24500,
     "ncdNetIssuance5d": -8400,
     "ncdOutstanding": 5732850,
@@ -14067,14 +14067,14 @@
       "tfss": 1.0558486649613539,
       "primarySecondary": -2.2195377076263454,
       "taiborSlope": 0.4738525762340539,
-      "corridor": -0.6730461322085473,
+      "corridor": -0.676448090144048,
       "ncdNetIssuance": 0.26797936556342095
     },
     "compositeDispersion": {
       "tfss": 0.42698669638396114,
       "primarySecondary": 1.208509918131507,
       "taiborSlope": 0.06049701553704033,
-      "corridor": 0.005206428651730047,
+      "corridor": 0.004697330137074323,
       "ncdNetIssuance": 190849.9018531129
     },
     "excludedInputs": [
@@ -14084,7 +14084,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.299,
@@ -14106,7 +14106,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": 35200,
     "ncdNetIssuance5d": 26450,
     "ncdOutstanding": 5768050,
@@ -14130,14 +14130,14 @@
       "tfss": 1.0487697298446994,
       "primarySecondary": -2.1627133928502777,
       "taiborSlope": 0.46100502113508846,
-      "corridor": -0.9831152841914469,
+      "corridor": -0.9793857865387767,
       "ncdNetIssuance": 0.4469161024636412
     },
     "compositeDispersion": {
       "tfss": 0.4179500235939965,
       "primarySecondary": 1.2319786225372942,
       "taiborSlope": 0.05983304317478395,
-      "corridor": 0.005199458037996742,
+      "corridor": 0.004690865162443088,
       "ncdNetIssuance": 189815.8430388134
     },
     "excludedInputs": [
@@ -14147,7 +14147,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.222,
@@ -14169,7 +14169,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.812,
-    "corridorPosition": -0.0111,
+    "corridorPosition": -0.01,
     "ncdNetIssuance": 71550,
     "ncdNetIssuance5d": 127850,
     "ncdOutstanding": 5839600,
@@ -14193,14 +14193,14 @@
       "tfss": 1.0314093381359404,
       "primarySecondary": -2.1039546964583336,
       "taiborSlope": 0.44807580252600443,
-      "corridor": -0.9670064490556258,
+      "corridor": -0.9633285477073099,
       "ncdNetIssuance": 0.9683609150122385
     },
     "compositeDispersion": {
       "tfss": 0.4182788062073222,
       "primarySecondary": 1.2555324208168515,
       "taiborSlope": 0.059141778803143946,
-      "corridor": 0.005205066975767191,
+      "corridor": 0.004695525056429316,
       "ncdNetIssuance": 189752.2543692755
     },
     "excludedInputs": [
@@ -14210,7 +14210,7 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": -0.035,
@@ -14232,7 +14232,7 @@
     "taibor3m": 1.68378,
     "taiborSlopeBp": 29.97,
     "overnightRate": 0.811,
-    "corridorPosition": -0.0119,
+    "corridorPosition": -0.0108,
     "ncdNetIssuance": 67500,
     "ncdNetIssuance5d": 192750,
     "ncdOutstanding": 5907100,
@@ -14256,14 +14256,14 @@
       "tfss": 1.0143538098691107,
       "primarySecondary": -2.048708040118619,
       "taiborSlope": 0.4350511162484436,
-      "corridor": -1.102640915406702,
+      "corridor": -1.1153693879639468,
       "ncdNetIssuance": 1.2872754833132725
     },
     "compositeDispersion": {
       "tfss": 0.4184930306070423,
       "primarySecondary": 1.2782446052431968,
       "taiborSlope": 0.05842225365579642,
-      "corridor": 0.005226089399987975,
+      "corridor": 0.004715179314959528,
       "ncdNetIssuance": 190617.29743554463
     },
     "excludedInputs": [
@@ -14273,11 +14273,74 @@
       },
       {
         "key": "corridor",
-        "reason": "O/N 走廊位置：120 日標準差 5.2e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
     "compositeZ": 0.084,
     "compositeZ5d": -0.101,
+    "guardApplied": null
+  },
+  {
+    "date": "2026-12-17",
+    "status": "normal",
+    "eventFlags": [
+      "理監事會前後"
+    ],
+    "tfssBp": 41.72,
+    "tfssChange5dBp": 0,
+    "taibir90Primary": 2.101,
+    "taibir90Secondary": 1.8957,
+    "primarySecondaryBp": 20.53,
+    "taibirSlopeBp": 34.1,
+    "taibor3m": 1.68378,
+    "taiborSlopeBp": 29.97,
+    "overnightRate": 0.813,
+    "corridorPosition": -0.0092,
+    "ncdNetIssuance": 9900,
+    "ncdNetIssuance5d": 208650,
+    "ncdOutstanding": 5917000,
+    "repoOperation": false,
+    "foreignNet": -9622,
+    "foreignNet5d": -43824,
+    "usdTwd": 33.12,
+    "usdTwdVol20": 3.5,
+    "sofr90": null,
+    "fxNominalSpreadBp": null,
+    "stats": {
+      "percentile60": 80,
+      "percentile120": 87.5,
+      "zScore60": 0.7057952012880782,
+      "zScore120": 1.0003026300251978,
+      "sample60": 60,
+      "sample120": 120,
+      "provisional": false
+    },
+    "compositeInputs": {
+      "tfss": 1.0003026300251978,
+      "primarySecondary": -1.9959426842324774,
+      "taiborSlope": 0.42191598050134127,
+      "corridor": -0.7661419517007239,
+      "ncdNetIssuance": 1.345443646991765
+    },
+    "compositeDispersion": {
+      "tfss": 0.4202061663305559,
+      "primarySecondary": 1.2999287774293211,
+      "taiborSlope": 0.05767341001035246,
+      "corridor": 0.004726060654028425,
+      "ncdNetIssuance": 191671.9193779393
+    },
+    "excludedInputs": [
+      {
+        "key": "taiborSlope",
+        "reason": "TAIBOR 斜率：120 日標準差 0.06 低於材料性門檻 0.25，變動幅度不具經濟意義"
+      },
+      {
+        "key": "corridor",
+        "reason": "O/N 走廊位置：120 日標準差 4.7e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+      }
+    ],
+    "compositeZ": 0.117,
+    "compositeZ5d": -0.071,
     "guardApplied": null
   }
 ]
