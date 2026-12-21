@@ -14367,8 +14367,8 @@
     "foreignNet5d": 27135,
     "usdTwd": 33.105,
     "usdTwdVol20": 3.46,
-    "sofr90": null,
-    "fxNominalSpreadBp": null,
+    "sofr90": 3.94974,
+    "fxNominalSpreadBp": 214.06,
     "stats": {
       "percentile60": 0.8333333333333334,
       "percentile120": 0.4166666666666667,
@@ -14404,6 +14404,74 @@
     ],
     "compositeZ": -2.541,
     "compositeZ5d": -0.519,
+    "guardApplied": null
+  },
+  {
+    "date": "2026-12-21",
+    "status": "normal",
+    "eventFlags": [
+      "年底",
+      "理監事會前後"
+    ],
+    "tfssBp": 39.1,
+    "tfssChange5dBp": -2.62,
+    "taibir90Primary": 2.2003,
+    "taibir90Secondary": 2.0237,
+    "primarySecondaryBp": 17.66,
+    "taibirSlopeBp": 33.7,
+    "taibor3m": 1.80933,
+    "taiborSlopeBp": 30.02,
+    "overnightRate": null,
+    "corridorPosition": null,
+    "ncdNetIssuance": null,
+    "ncdNetIssuance5d": null,
+    "ncdOutstanding": null,
+    "repoOperation": false,
+    "foreignNet": 47215,
+    "foreignNet5d": 49443,
+    "usdTwd": null,
+    "usdTwdVol20": 3.54,
+    "sofr90": null,
+    "fxNominalSpreadBp": null,
+    "stats": {
+      "percentile60": 2.5,
+      "percentile120": 1.25,
+      "zScore60": -4.542703062053992,
+      "zScore120": -4.038564709609496,
+      "sample60": 60,
+      "sample120": 120,
+      "provisional": false
+    },
+    "compositeInputs": {
+      "tfss": -4.038564709609496,
+      "primarySecondary": -3.730868168017299,
+      "taiborSlope": 1.252520394824459,
+      "corridor": null,
+      "ncdNetIssuance": null
+    },
+    "compositeDispersion": {
+      "tfss": 0.534451425658955,
+      "primarySecondary": 1.441688571606226,
+      "taiborSlope": 0.056885301264913875,
+      "corridor": 0.0047332156675515625,
+      "ncdNetIssuance": 192500.51541295619
+    },
+    "excludedInputs": [
+      {
+        "key": "taiborSlope",
+        "reason": "TAIBOR 斜率：120 日標準差 0.06 低於材料性門檻 0.25，變動幅度不具經濟意義"
+      },
+      {
+        "key": "corridor",
+        "reason": "O/N 走廊位置：樣本不足"
+      },
+      {
+        "key": "ncdNetIssuance",
+        "reason": "NCD 淨發行：樣本不足"
+      }
+    ],
+    "compositeZ": -3.885,
+    "compositeZ5d": -1.252,
     "guardApplied": null
   }
 ]
