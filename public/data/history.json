@@ -14555,12 +14555,12 @@
     "ncdNetIssuance5d": 226360,
     "ncdOutstanding": 6133460,
     "repoOperation": false,
-    "foreignNet": 10390,
-    "foreignNet5d": 56287,
+    "foreignNet": 10437,
+    "foreignNet5d": 56334,
     "usdTwd": 33.096,
     "usdTwdVol20": 2.24,
-    "sofr90": null,
-    "fxNominalSpreadBp": null,
+    "sofr90": 3.96756,
+    "fxNominalSpreadBp": 215.77,
     "stats": {
       "percentile60": 5.833333333333333,
       "percentile120": 31.25,
@@ -14596,6 +14596,74 @@
     ],
     "compositeZ": -0.746,
     "compositeZ5d": -1.187,
+    "guardApplied": null
+  },
+  {
+    "date": "2026-12-24",
+    "status": "normal",
+    "eventFlags": [
+      "年底",
+      "理監事會前後"
+    ],
+    "tfssBp": 40.96,
+    "tfssChange5dBp": -0.76,
+    "taibir90Primary": 2.2197,
+    "taibir90Secondary": null,
+    "primarySecondaryBp": null,
+    "taibirSlopeBp": 33.2,
+    "taibor3m": 1.81011,
+    "taiborSlopeBp": 30.03,
+    "overnightRate": 0.938,
+    "corridorPosition": -0.0102,
+    "ncdNetIssuance": 74700,
+    "ncdNetIssuance5d": 291160,
+    "ncdOutstanding": 6208160,
+    "repoOperation": false,
+    "foreignNet": 25300,
+    "foreignNet5d": 91256,
+    "usdTwd": 33.043,
+    "usdTwdVol20": 2.33,
+    "sofr90": null,
+    "fxNominalSpreadBp": null,
+    "stats": {
+      "percentile60": 5.833333333333333,
+      "percentile120": 30,
+      "zScore60": -1.030249587513687,
+      "zScore120": -0.5352549447651087,
+      "sample60": 60,
+      "sample120": 120,
+      "provisional": false
+    },
+    "compositeInputs": {
+      "tfss": -0.5352549447651087,
+      "primarySecondary": null,
+      "taiborSlope": 1.371085527182118,
+      "corridor": -0.9051733571533668,
+      "ncdNetIssuance": 1.6107257627721119
+    },
+    "compositeDispersion": {
+      "tfss": 0.533702060038079,
+      "primarySecondary": 1.5627898842205954,
+      "taiborSlope": 0.05573442732179907,
+      "corridor": 0.004755074409395594,
+      "ncdNetIssuance": 199788.36604615254
+    },
+    "excludedInputs": [
+      {
+        "key": "primarySecondary",
+        "reason": "初次級利差：樣本不足"
+      },
+      {
+        "key": "taiborSlope",
+        "reason": "TAIBOR 斜率：120 日標準差 0.06 低於材料性門檻 0.25，變動幅度不具經濟意義"
+      },
+      {
+        "key": "corridor",
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+      }
+    ],
+    "compositeZ": 0.538,
+    "compositeZ5d": -1.103,
     "guardApplied": null
   }
 ]
