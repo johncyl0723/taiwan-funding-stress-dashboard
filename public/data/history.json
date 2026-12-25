@@ -14608,8 +14608,8 @@
     "tfssBp": 40.96,
     "tfssChange5dBp": -0.76,
     "taibir90Primary": 2.2197,
-    "taibir90Secondary": null,
-    "primarySecondaryBp": null,
+    "taibir90Secondary": 2.0378,
+    "primarySecondaryBp": 18.19,
     "taibirSlopeBp": 33.2,
     "taibor3m": 1.81011,
     "taiborSlopeBp": 30.03,
@@ -14623,8 +14623,8 @@
     "foreignNet5d": 91256,
     "usdTwd": 33.043,
     "usdTwdVol20": 2.33,
-    "sofr90": null,
-    "fxNominalSpreadBp": null,
+    "sofr90": 3.97104,
+    "fxNominalSpreadBp": 216.09,
     "stats": {
       "percentile60": 5.833333333333333,
       "percentile120": 30,
@@ -14636,23 +14636,19 @@
     },
     "compositeInputs": {
       "tfss": -0.5352549447651087,
-      "primarySecondary": null,
+      "primarySecondary": -2.913478468700109,
       "taiborSlope": 1.371085527182118,
       "corridor": -0.9051733571533668,
       "ncdNetIssuance": 1.6107257627721119
     },
     "compositeDispersion": {
       "tfss": 0.533702060038079,
-      "primarySecondary": 1.5627898842205954,
+      "primarySecondary": 1.6180258011093507,
       "taiborSlope": 0.05573442732179907,
       "corridor": 0.004755074409395594,
       "ncdNetIssuance": 199788.36604615254
     },
     "excludedInputs": [
-      {
-        "key": "primarySecondary",
-        "reason": "初次級利差：樣本不足"
-      },
       {
         "key": "taiborSlope",
         "reason": "TAIBOR 斜率：120 日標準差 0.06 低於材料性門檻 0.25，變動幅度不具經濟意義"
@@ -14662,8 +14658,8 @@
         "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
       }
     ],
-    "compositeZ": 0.538,
-    "compositeZ5d": -1.103,
+    "compositeZ": -0.613,
+    "compositeZ5d": -1.333,
     "guardApplied": null
   }
 ]
