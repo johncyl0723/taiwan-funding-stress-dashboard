@@ -14687,8 +14687,8 @@
     "foreignNet5d": 72191,
     "usdTwd": 33.031,
     "usdTwdVol20": 2.33,
-    "sofr90": null,
-    "fxNominalSpreadBp": null,
+    "sofr90": 3.98539,
+    "fxNominalSpreadBp": 217.54,
     "stats": {
       "percentile60": 7.5,
       "percentile120": 32.083333333333336,
@@ -14724,6 +14724,70 @@
     ],
     "compositeZ": -0.661,
     "compositeZ5d": -0.957,
+    "guardApplied": null
+  },
+  {
+    "date": "2026-12-29",
+    "status": "normal",
+    "eventFlags": [
+      "季底",
+      "年底"
+    ],
+    "tfssBp": 40.96,
+    "tfssChange5dBp": 1.86,
+    "taibir90Primary": 2.2197,
+    "taibir90Secondary": 2.0378,
+    "primarySecondaryBp": 18.19,
+    "taibirSlopeBp": 33.2,
+    "taibor3m": 1.81011,
+    "taiborSlopeBp": 30.03,
+    "overnightRate": 0.936,
+    "corridorPosition": -0.0119,
+    "ncdNetIssuance": 52000,
+    "ncdNetIssuance5d": 146310,
+    "ncdOutstanding": 6221710,
+    "repoOperation": false,
+    "foreignNet": null,
+    "foreignNet5d": null,
+    "usdTwd": 33.025,
+    "usdTwdVol20": 2.34,
+    "sofr90": null,
+    "fxNominalSpreadBp": null,
+    "stats": {
+      "percentile60": 6.666666666666667,
+      "percentile120": 30.416666666666664,
+      "zScore60": -0.9742724882276811,
+      "zScore120": -0.5116443584187144,
+      "sample60": 60,
+      "sample120": 120,
+      "provisional": false
+    },
+    "compositeInputs": {
+      "tfss": -0.5116443584187144,
+      "primarySecondary": -2.685092609935448,
+      "taiborSlope": 1.3462520873318329,
+      "corridor": -1.2274941837725808,
+      "ncdNetIssuance": 0.8566489484986856
+    },
+    "compositeDispersion": {
+      "tfss": 0.5281989248064285,
+      "primarySecondary": 1.7189661601445856,
+      "taiborSlope": 0.05447221513966755,
+      "corridor": 0.004808576755825646,
+      "ncdNetIssuance": 200396.02910842895
+    },
+    "excludedInputs": [
+      {
+        "key": "taiborSlope",
+        "reason": "TAIBOR 斜率：120 日標準差 0.05 低於材料性門檻 0.25，變動幅度不具經濟意義"
+      },
+      {
+        "key": "corridor",
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+      }
+    ],
+    "compositeZ": -0.78,
+    "compositeZ5d": -0.714,
     "guardApplied": null
   }
 ]
