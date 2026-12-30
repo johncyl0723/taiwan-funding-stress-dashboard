@@ -14747,12 +14747,12 @@
     "ncdNetIssuance5d": 146310,
     "ncdOutstanding": 6221710,
     "repoOperation": false,
-    "foreignNet": null,
-    "foreignNet5d": null,
+    "foreignNet": 22444,
+    "foreignNet5d": 44076,
     "usdTwd": 33.025,
     "usdTwdVol20": 2.34,
-    "sofr90": null,
-    "fxNominalSpreadBp": null,
+    "sofr90": 3.9892,
+    "fxNominalSpreadBp": 217.91,
     "stats": {
       "percentile60": 6.666666666666667,
       "percentile120": 30.416666666666664,
@@ -14787,6 +14787,70 @@
       }
     ],
     "compositeZ": -0.78,
+    "compositeZ5d": -0.714,
+    "guardApplied": null
+  },
+  {
+    "date": "2026-12-30",
+    "status": "normal",
+    "eventFlags": [
+      "季底",
+      "年底"
+    ],
+    "tfssBp": 40.96,
+    "tfssChange5dBp": 0.1,
+    "taibir90Primary": 2.2197,
+    "taibir90Secondary": 2.0378,
+    "primarySecondaryBp": 18.19,
+    "taibirSlopeBp": 33.2,
+    "taibor3m": 1.81011,
+    "taiborSlopeBp": 30.03,
+    "overnightRate": 0.938,
+    "corridorPosition": -0.0102,
+    "ncdNetIssuance": 4670,
+    "ncdNetIssuance5d": 133980,
+    "ncdOutstanding": 6226380,
+    "repoOperation": false,
+    "foreignNet": -16441,
+    "foreignNet5d": 43446,
+    "usdTwd": 33.05,
+    "usdTwdVol20": 2.29,
+    "sofr90": null,
+    "fxNominalSpreadBp": null,
+    "stats": {
+      "percentile60": 7.5,
+      "percentile120": 30.833333333333336,
+      "zScore60": -0.947293044334674,
+      "zScore120": -0.5032583775901491,
+      "sample60": 60,
+      "sample120": 120,
+      "provisional": false
+    },
+    "compositeInputs": {
+      "tfss": -0.5032583775901491,
+      "primarySecondary": -2.5894625244368084,
+      "taiborSlope": 1.3332598969325755,
+      "corridor": -0.859232479964042,
+      "ncdNetIssuance": 0.7875065130340148
+    },
+    "compositeDispersion": {
+      "tfss": 0.5282243578463822,
+      "primarySecondary": 1.762045195457068,
+      "taiborSlope": 0.05381546401051166,
+      "corridor": 0.004799826313408526,
+      "ncdNetIssuance": 199953.22956958698
+    },
+    "excludedInputs": [
+      {
+        "key": "taiborSlope",
+        "reason": "TAIBOR 斜率：120 日標準差 0.05 低於材料性門檻 0.25，變動幅度不具經濟意義"
+      },
+      {
+        "key": "corridor",
+        "reason": "O/N 走廊位置：120 日標準差 4.8e-3 低於材料性門檻 0.01，變動幅度不具經濟意義"
+      }
+    ],
+    "compositeZ": -0.768,
     "compositeZ5d": -0.714,
     "guardApplied": null
   }
