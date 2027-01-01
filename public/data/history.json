@@ -14879,8 +14879,8 @@
     "foreignNet5d": 11538,
     "usdTwd": 33.088,
     "usdTwdVol20": 2.25,
-    "sofr90": null,
-    "fxNominalSpreadBp": null,
+    "sofr90": 3.99638,
+    "fxNominalSpreadBp": 218.61,
     "stats": {
       "percentile60": 5.833333333333333,
       "percentile120": 28.749999999999996,

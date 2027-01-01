@@ -24,8 +24,8 @@
     "foreignNet5d": 11538,
     "usdTwd": 33.088,
     "usdTwdVol20": 2.25,
-    "sofr90": null,
-    "fxNominalSpreadBp": null,
+    "sofr90": 3.99638,
+    "fxNominalSpreadBp": 218.61,
     "stats": {
       "percentile60": 5.833333333333333,
       "percentile120": 28.749999999999996,
@@ -62,7 +62,7 @@
     "compositeZ": -0.974,
     "compositeZ5d": -0.759,
     "guardApplied": null,
-    "updatedAt": "2026-12-31T11:58:44.085Z",
+    "updatedAt": "2027-01-01T12:16:09.899Z",
     "sources": [
       {
         "label": "TDCC TAIBIR 初級（歷史查詢）",
@@ -107,18 +107,18 @@
       {
         "label": "NY Fed SOFR 平均指數",
         "url": "https://www.newyorkfed.org/markets/reference-rates/sofr-averages-and-index",
-        "asOf": "2026-12-30"
+        "asOf": "2026-12-31"
       }
     ],
     "sourceStatus": {
+      "USD SOFR": "USD SOFR 已讀取（200 筆）",
+      "外資買賣超": "外資買賣超 已讀取（10 筆）",
       "TDCC 次級": "TDCC 次級 已讀取（136 筆）",
       "TDCC 初級": "TDCC 初級 已讀取（136 筆）",
-      "USD SOFR": "USD SOFR 已讀取（200 筆）",
       "央行貼放利率": "央行貼放利率 已讀取（20 筆）",
-      "外資買賣超": "外資買賣超 已讀取（11 筆）",
       "央行 NCD": "央行 NCD 已讀取（12 筆）",
-      "TAIBOR": "TAIBOR 已讀取（146 筆）",
       "新臺幣匯率": "新臺幣匯率 已讀取（160 筆）",
+      "TAIBOR": "TAIBOR 已讀取（146 筆）",
       "央行 O/N": "央行 O/N 已讀取（160 筆）",
       "超額準備": "超額準備 已讀取（191 期，最新 2026-11）",
       "準備貨幣": "準備貨幣 已讀取（359 期，最新 2026-11）",
@@ -128,7 +128,7 @@
       "五大銀行基準利率": "五大銀行基準利率 已讀取（288 期，最新 2026-11）",
       "票券週統計": "票券週統計 已讀取（15 週）",
       "364D NCD 標售": "364D NCD 標售 已讀取（2 次）",
-      "新聞": "新聞 已讀取（央行 8 則、媒體 8 則）",
+      "新聞": "新聞 已讀取（央行 8 則、媒體 7 則）",
       "AI 評論": "AI 評論 已生成（haiku（Claude Code 訂閱））",
       "新聞摘要": "新聞摘要 已生成（haiku（Claude Code 訂閱））"
     },
@@ -144,7 +144,7 @@
     "pressureSource": "短端與 1–3 個月資金成本皆未見明顯壓力。90 天期初級較次級高 18.2 bp。",
     "policyObservation": "央行公開市場操作維持例行步調。央行近 5 個交易日 NCD 淨釋出 680 百萬元。",
     "researchView": "TSS 綜合指數 5 日均 -0.76，較前一交易日 -0.05、較一週前 +0.43。目前由 NCD 淨發行（z 0.11）主導，合成共採用 3 個子指標。距離「開始偏緊」門檻還有 1.76。另有 2 項子指標未納入合成，原因見下方子指標分解。本日落在季底、年底，資金偏緊屬季節性常態，燈號不因此升級。本摘要為規則式模板依當日數據自動產生，僅供公開市場研究參考。",
-    "fxView": "尚無資料。資料不足，無法比較。",
+    "fxView": "90 日均 3.996%。218.6 bp，美元名目上較貴。避險後的隱含台幣成本需要換匯點，該資料尚未接上，因此無法據此做切換決策。",
     "readings": {
       "tss": "TSS 綜合指數 5 日均 -0.76，較前一交易日 -0.05、較一週前 +0.43。目前由 NCD 淨發行（z 0.11）主導，合成共採用 3 個子指標。距離「開始偏緊」門檻還有 1.76。",
       "ncdNetIssuance": "近 5 個交易日淨釋出 680 百萬元，當日 -93,600 百萬元。",
@@ -157,8 +157,8 @@
       "primarySecondary": "18.2 bp，較 5 個交易日前 +0.0 bp。120 日 z-score -2.50。",
       "taibirSlope": "33.2 bp。曲線偏陡，短天期相對便宜。",
       "foreignNet": "近 5 個交易日淨買超 11,538 百萬元。",
-      "sofr": "尚無資料。",
-      "fxSpread": "資料不足，無法比較。",
+      "sofr": "90 日均 3.996%。",
+      "fxSpread": "218.6 bp，美元名目上較貴。避險後的隱含台幣成本需要換匯點，該資料尚未接上，因此無法據此做切換決策。",
       "usdTwd": "33.088，20 日年化波動 2.3%。"
     },
     "risksAndLimits": [
@@ -169,12 +169,12 @@
       "外幣通道缺少換匯點，無法計算避險後的隱含台幣成本。",
       "公開資料可能有發布與擷取延遲，指標判讀不構成投資、融資或交易建議。"
     ],
-    "generatedAt": "2026-12-31T11:58:44.085Z"
+    "generatedAt": "2027-01-01T12:16:09.900Z"
   },
   "aiCommentary": {
-    "text": "資金面燈號為 normal。TSS 5 日均 z 為 -0.76，低於 1.0 偏緊門檻；當日 -0.97，較前一日下降 0.05。初級－次級利差 18.2 bp（z -2.50）偏低最為突出，票券相對銀行間溢酬 40.9 bp（z -0.53）與 NCD 淨發行（z 0.11）接近中性。外資近 5 日買超 11,538 百萬元。季底與年底旗標同時存在，現有資料無法區分其影響。\n\n留意兩點。其一，TAIBOR 斜率與 O/N 走廊位置因 120 日標準差低於門檻而被排除，但 O/N 走廊位置同時列於納入子指標（z -1.38）；排除的「TAIBOR 斜率」與納入的「TAIBOR 1W–3M 斜率」（30 bp，z 1.50）名稱相近，資料無法確定是否為同一指標。其二，SOFR 90 日均無資料。新聞標題僅提及 12 月 28 日存放準備金利率調整與 1 月 364 天期定存單開標，未附內容，無法與數據互相印證。",
+    "text": "資金面維持正常區間。TSS 綜合指數當日為 -0.97，5 日均值為 -0.76，均低於 1.0 的偏緊門檻，較前一日下降 0.05。合成目前由三項子指標構成，其中初級－次級利差（18.2 bp，z -2.50）偏離幅度最大，主導本日讀數；票券相對銀行間溢酬（z -0.53）與 NCD 淨發行（z 0.11）則較接近中性。隔夜拆款利率為 0.935%，3M TAIBOR 為 1.810%，外資近 5 日淨買超 115.38 億元。\n\n當日為季底與年底，指標可能受跨期因素影響。TAIBOR 1W–3M 斜率 z 為 1.50 偏高，但因變動幅度不具材料性，未納入合成。12 月 28 日央行公告調整準備金存款利率，標題未載明幅度與影響，無法據以判斷其與數據的因果關係。",
     "model": "haiku（Claude Code 訂閱）",
-    "generatedAt": "2026-12-31T11:58:44.085Z"
+    "generatedAt": "2027-01-01T12:16:09.899Z"
   },
   "news": [
     {
@@ -263,24 +263,10 @@
       "official": false
     },
     {
-      "title": "台灣貨幣市場：短率依舊持平，資金寬鬆淡化連假影響轉關注月底變數",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DMVhEU05SakY5MHQxSWdqX0lZTkJIUmRoUW5ZSXdnNGlHaC1DcUFOZ25QSWJKeTY1cGZ0NXZWNFY5SjlmVXRsTWI5NTI3by1wMUk0RFk4VnFienRTd1k0TzBCdmY0UFhRWGhxYlA5ZW9IaTc1bDNZ?oc=5",
-      "source": "TradingView",
-      "date": "2026-12-27",
-      "official": false
-    },
-    {
       "title": "台灣貨幣市場：短率續靠向區間低位，一年存單交割無礙提存期初偏鬆格局",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vZ2VZa1o3bVpneDgwNGVydkhwTXh3X1dOQV9taDVrRHoxTlZNTzgydzh5N3pvc1dXWERNeHVjMElieTFHTHdiYXBySUFDejNHVmZ2Q2piOXJhQndROHlsc1RnbDM2SEg4QjZIMWpFLU14cGF4T1FQU3V6YTVYOE0?oc=5",
       "source": "TradingView",
       "date": "2026-12-26",
-      "official": false
-    },
-    {
-      "title": "台灣貨幣市場：短率略靠向區間高位，因月底前衝刺放款與回補積數需求",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kbHdPM0Rmb0paVS1zbXBnQjVDeUJtZWNILW5OWGVaa1FwZTJjQUd3X2xvSXFIc2E3SGREdkJUT25hSldXWVVIWlpreEUwa3B6YnR3c3ZjeHhLMDMyMlV0NlI1TkhUY09vQ2NqNHViOElzMVVIdGlN?oc=5",
-      "source": "TradingView",
-      "date": "2026-12-25",
       "official": false
     },
     {
@@ -291,17 +277,24 @@
       "official": false
     },
     {
-      "title": "央行2年期定存單超搶手 銀行投標倍數衝3.54倍創今年新高",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ONW02YzI3Vl9wUnBIMlRLSVJUbE53T2dqNThaU2lURjhheUlpekhBNUtqMWh5SkxtWnNKVUViSTN2VDZiSEZCa1ZJY0V0UFRh0gFWQVVfeXFMTURDNy1GTUQwbzBDRk1XdGNvWk9PNkhfakhidXFXTGNDemtfVl9fX2dvZFdMLURtXzZHQzJhX2FYNHpMdnJDbll3RGFrRW9yTGpBeDJ1SGc?oc=5",
-      "source": "UDN",
+      "title": "央行升息後首標2年期定存單 利率升至1.584%、投標倍數3.54倍",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJdXZ2ZFhlZlVNQ1dlV1BTRk8wSlBWSC00c2Zmak0xWEYyVHAwaFBjd1Z6OEM0NE1LeE5NaFE5c0JTWndTQUpGR0VsNWgxYkx0R0E?oc=5",
+      "source": "蕃新聞",
       "date": "2026-12-19",
+      "official": false
+    },
+    {
+      "title": "台灣貨幣市場：短率持穩、隔拆利率收升至0.813%，央行稍早宣布升息半碼",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XTDl5U1dFMFl4R0dXSWhudGlVU1pweHZxa2l1Zi03N3JVc0hsT2NUTUtxMjl0LWV4YkJLLWJoT0lCYU1DRGY0MENsRGUwdDJCdmxTVVp2S19QcTJwaUp4V2E5VXhHa1pYR1NKaDkxTlFlZDNJMTN3?oc=5",
+      "source": "TradingView",
+      "date": "2026-12-18",
       "official": false
     }
   ],
   "newsDigest": {
-    "official": "央行：12/17理事會調升各項政策利率0.125個百分點（12/18起）；12/28起準備金乙戶存款利率調為活期性0.867%、定期性1.583%。116年1月364天期定存單標售800億元，加權平均利率1.596%，投標倍數2.13。11月衍生性商品交易量23兆1,306億元，月減1.38%。",
-    "media": "僅根據標題：364天期定存單利率回升至1.596%，仍低於市場預期；貨幣市場整體資金寬鬆，短率在區間內小幅波動；票券商資金缺口帶動拆借利率略揚；月底與跨年資金變數受關注；農曆年前標售額降至800億元。",
+    "official": "115年11月衍生性商品交易量23兆1,306億元，月減1.38%；116年1月364天期定存單得標800億元、加權利率1.596%；115年12月28日起準備金乙戶存款活期性利率0.867%、定期性1.583%；11月流動準備比率22.76%，月減0.28個百分點。",
+    "media": "僅依標題：央行364天期存單利率回升至1.596%，媒體稱仍低於市場預期；1月標售額降至800億元，因應農曆年關資金需求；升息後2年期存單利率升至1.584%；貨幣市場資金整體寬鬆，票券資金缺口致拆借利率微揚。",
     "model": "haiku（Claude Code 訂閱）",
-    "generatedAt": "2026-12-31T11:58:42.622Z"
+    "generatedAt": "2027-01-01T12:15:59.303Z"
   }
 }
